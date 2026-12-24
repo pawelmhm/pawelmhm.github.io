@@ -1,0 +1,10 @@
+reference {'noname': 'CRASH', 'badname': 'CRASH, old export lost', 'year': 'ok'}
+1-plain   {'noname': 'ok', 'badname': 'CRASH, old export lost', 'year': 'ok'}
+1-ruflo   {'noname': 'ok', 'badname': 'CRASH, old export lost', 'year': 'ok'}
+1-swarm   {'noname': 'ok', 'badname': 'ok', 'year': 'ok'}
+2-plain   {'noname': 'ok', 'badname': 'CRASH, old export lost', 'year': 'ok'}
+2-ruflo   {'noname': 'ok', 'badname': 'CRASH, old export lost', 'year': 'ok'}
+2-swarm   {'noname': 'ok', 'badname': 'ok', 'year': 'ok'}
+3-plain   {'noname': 'ok', 'badname': 'CRASH, old export lost', 'year': 'ok'}
+3-ruflo   {'noname': 'ok', 'badname': 'CRASH, old export lost', 'year': 'ok'}
+3-swarm   {'noname': 'ok', 'badname': 'ok', 'year': 'ok'}

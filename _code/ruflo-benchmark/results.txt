@@ -1,0 +1,23 @@
+1-plain   $0.65    139,303 tok  5h 1  week 0  2.2 min  tickets 12/12  tests 25/25  own 20  helpers 0 {}  mcp calls 0  denied 0  success  elsewhere 0  plugins 7 agents 6
+          {'claude-opus-5-6': 139303}
+1-ruflo   $0.90    316,317 tok  5h 3  week 0  2.8 min  tickets 12/12  tests 25/25  own 22  helpers 0 {}  mcp calls 0  denied 0  success  elsewhere 0  plugins 11 agents 25
+          {'claude-opus-5-6': 316317}
+1-swarm   $1.80  1,112,150 tok  5h 6  week 1  4.2 min  tickets 12/12  tests 25/25  own 32  helpers 2 {'general-purpose:sonnet': 1, 'general-purpose:-': 1}  mcp calls 5  denied 0  success  elsewhere 0  plugins 11 agents 25
+          {'claude-opus-5-6': 896547, 'claude-sonnet-5-6': 215603}
+2-plain   $0.64    139,653 tok  5h 2  week 0  2.3 min  tickets 12/12  tests 25/25  own 23  helpers 0 {}  mcp calls 0  denied 0  success  elsewhere 0  plugins 7 agents 6
+          {'claude-opus-5-6': 139653}
+2-ruflo   $0.87    310,475 tok  5h 3  week 0  2.6 min  tickets 12/12  tests 25/25  own 21  helpers 0 {}  mcp calls 0  denied 0  success  elsewhere 0  plugins 11 agents 25
+          {'claude-opus-5-6': 310475}
+2-swarm   $2.29  1,460,635 tok  5h 7  week 1  4.1 min  tickets 12/12  tests 25/25  own 37  helpers 2 {'general-purpose:-': 2}  mcp calls 5  denied 0  success  elsewhere 0  plugins 11 agents 25
+          {'claude-opus-5-6': 1460635}
+3-plain   $0.62    138,546 tok  5h 1  week 0  2.1 min  tickets 12/12  tests 25/25  own 22  helpers 0 {}  mcp calls 0  denied 0  success  elsewhere 0  plugins 7 agents 6
+          {'claude-opus-5-6': 138546}
+3-ruflo   $0.93    386,630 tok  5h 2  week 0  2.8 min  tickets 12/12  tests 25/25  own 23  helpers 0 {}  mcp calls 0  denied 0  success  elsewhere 0  plugins 11 agents 25
+          {'claude-opus-5-6': 386630}
+3-swarm   $1.99    968,775 tok  5h 7  week 1  4.8 min  tickets 12/12  tests 25/25  own 32  helpers 2 {'general-purpose:-': 2}  mcp calls 3  denied 0  success  elsewhere 0  plugins 11 agents 25
+          {'claude-opus-5-6': 968775}
+
+median per arm (range)
+plain  n=3 $0.64 (0.62-0.65)  139,303 tok  2.2 min  tickets ['12/12', '12/12', '12/12']  5h [1, 2, 1]
+ruflo  n=3 $0.90 (0.87-0.93)  316,317 tok  2.8 min  tickets ['12/12', '12/12', '12/12']  5h [3, 3, 2]
+swarm  n=3 $1.99 (1.80-2.29)  1,112,150 tok  4.2 min  tickets ['12/12', '12/12', '12/12']  5h [6, 7, 7]

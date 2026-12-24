@@ -1,0 +1,15 @@
+1-plain {'agents': 6, 'slash_commands': 67, 'skills': 33, 'tools': 26}
+1-ruflo {'agents': 25, 'slash_commands': 250, 'skills': 57, 'tools': 497}
+1-swarm {'agents': 25, 'slash_commands': 250, 'skills': 57, 'tools': 497}
+   tester: ruflo=('sonnet', 'explicit') passed=sonnet answered=['claude-sonnet-5-6']
+   reviewer: ruflo=('inherit', 'explicit') passed=(none) answered=['claude-opus-5-6']
+2-plain {'agents': 6, 'slash_commands': 67, 'skills': 33, 'tools': 26}
+2-ruflo {'agents': 25, 'slash_commands': 250, 'skills': 57, 'tools': 498}
+2-swarm {'agents': 25, 'slash_commands': 250, 'skills': 57, 'tools': 498}
+   tester: ruflo=('haiku', 'router') passed=(none) answered=['claude-opus-5-6']
+   reviewer: ruflo=('sonnet', 'router') passed=(none) answered=['claude-opus-5-6']
+3-plain {'agents': 6, 'slash_commands': 67, 'skills': 33, 'tools': 26}
+3-ruflo {'agents': 25, 'slash_commands': 250, 'skills': 57, 'tools': 498}
+3-swarm {'agents': 25, 'slash_commands': 250, 'skills': 57, 'tools': 498}
+   io-coder: ruflo=not asked passed=(none) answered=['claude-opus-5-6']
+   reviewer: ruflo=not asked passed=(none) answered=['claude-opus-5-6']
