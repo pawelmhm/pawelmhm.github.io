@@ -11,6 +11,13 @@ Scripts and raw JSONL results behind the blog post ["Lightpanda, Cloudflare Kite
 - `results-pi.jsonl`: `cold` (10 runs), `warm` (20 runs), `memory` (3 runs), plus the earlier noisy `real` run kept for transparency.
 - `features-pi.md`: output of `browser_features.mjs` on the Pi 5.
 
+Added with the edit of 27/12/2026 (MacBook, Chrome `159.0.8154.113`, Lightpanda `1.0.11` macOS arm64):
+
+- `lightpanda_css.sh`: starts Lightpanda with external stylesheets (or iframes) on, for `browser_bench.mjs` and `browser_features.mjs`; usage at the top.
+- `stylesheets-mac.jsonl`: 24 sites x 3 runs: Lightpanda default, Lightpanda with stylesheets, Chrome.
+- `features-mac.md`: the feature checks with iframes on.
+- `block_fetch.mjs`: checks that Playwright can block a `fetch()` in Lightpanda on default settings.
+
 ## Versions tested
 
 - Hardware: Raspberry Pi 5 (4 GB RAM, Debian 13 trixie arm64), Node.js `v20.19.2`, `playwright-core`

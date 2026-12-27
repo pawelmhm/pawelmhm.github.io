@@ -2,6 +2,7 @@
 layout: post
 title: "Lightpanda, Cloudflare Kitesurf, and Chromium on real websites"
 date: 2026-12-27 12:00:00
+edited: 2026-12-27 21:13:00
 categories: ai browser web-scraping benchmark
 author: Paweł Miech
 keywords: lightpanda browser, cloudflare kitesurf, headless browser for ai agents, lightpanda vs chrome, kitesurf vs chrome, chromium headless benchmark
@@ -24,7 +25,7 @@ Both speak the Chrome DevTools Protocol (CDP), so the same Playwright script dro
 | sites with content in all 3 runs | **23/24** | 21/24 | 21/24 |
 | memory, idle (PSS) | **16 MB** | 360 MB | 401 MB |
 | memory, five real pages open (PSS) | **174 MB** (+158) | 880 MB (+520) | 968 MB (+567) |
-| Playwright feature checks (12 checks, excl. WebGL) | 7 full, 2 partial | 8/12 | **12/12** |
+| Playwright feature checks (12 checks, excl. WebGL) | 7 full, 2 partial ([edited](#edit)) | 8/12 | **12/12** |
 
 Unlike Obscura, Lightpanda reached the target content selector faster than Chromium on 16 of 19 common real sites (2.2x faster by median per-site ratio; 227 ms vs 526 ms overall median) while using 82% less memory with five real pages open. Local Kitesurf was 3.4x slower than Chromium by median per-site ratio (1,956 ms vs 526 ms overall median, faster on 0 of 19 sites) and added nearly as much per-page memory (+520 MB vs +567 MB), which aligns with Cloudflare's own caveat that Kitesurf trades wall-clock speed for isolate-based multi-tenancy on Workers.
 
@@ -57,7 +58,7 @@ I ran five tests:
 1. **Cold start (10 runs):** One-shot CLI fetch of a local static page and a local `js+fetch` page (100 list items loaded via `fetch('/data.json')`). Lightpanda ran `lightpanda fetch --dump html --wait-until done` with `LIGHTPANDA_DISABLE_TELEMETRY=true`; Chromium ran `--headless --virtual-time-budget=1000 --dump-dom` (`--virtual-time-budget` fast-forwards timers so `js+fetch` completes without sleeping 1,000 ms). Kitesurf is a long-lived `workerd` CDP server with no one-shot CLI dump.
 2. **Warm local pages (20 runs):** Each browser stays open and Playwright loads the same two local pages in fresh contexts, rotating engine order every round. `page.goto(..., { waitUntil: 'load' })` runs concurrently with a polling loop (`2 ms` interval on warm local pages, starting immediately at `t = 0`) so `ready` is recorded as soon as the target selector appears, without waiting for `load`.
 3. **Memory (3 runs):** Total Linux PSS across the entire process tree (`/proc/<pid>/smaps_rollup`), idle and after opening 5 real sites (Wikipedia, GitHub, The Guardian, MDN, and react.dev) as 5 tabs in one shared context so Lightpanda's single-context limit is respected identically across all three browsers.
-4. **24 real websites (3 runs each):** News, docs, package registries, SPAs, and e-commerce sites. Same concurrent navigation + `25 ms` selector polling (e.g., 30 `.athing` items on Hacker News or `pip install requests` on PyPI). Engine order rotates on every load. Chromium loaded images, CSS, and fonts by default (nothing blocked via `page.route`), so this compares default Chromium against Lightpanda's non-painting engine.
+4. **24 real websites (3 runs each):** News, docs, package registries, SPAs, and e-commerce sites. Same concurrent navigation + `25 ms` selector polling (e.g., 30 `.athing` items on Hacker News or `pip install requests` on PyPI). Engine order rotates on every load. Chromium loaded images, CSS, and fonts by default (nothing blocked via `page.route`), so this compares default Chromium against Lightpanda's non-painting engine ([edited](#edit)).
 5. **12 Playwright feature checks:** Clicking, forms, dropdowns, bounding-box layout, iframes, shadow DOM, cookies, request interception, file downloads, 2D canvas, PDF, and screenshots. WebGL was excluded from the score because the headless Pi has no GPU (all three returned `false`).
 
 ## Cold start and warm local pages
@@ -124,7 +125,7 @@ Lightpanda used 96% less memory than Chromium at idle (16 MB vs 401 MB) and 82% 
 
 Every Chrome-free engine has gaps, and they fail in different places (WebGL was also tested and returned `false` in all three engines because the headless Pi has no GPU, so it is excluded from the 12-check score):
 
-- **Lightpanda (7 full, 2 partial of 12)** passed element bounding-box layout (added in 1.0.5+), file downloads, shadow DOM, cookies, and forms, and produced text/layout-only PDFs and screenshots, but failed iframes, request interception (`page.route`), and 2D canvas.
+- **Lightpanda (7 full, 2 partial of 12)** passed element bounding-box layout (added in 1.0.5+), file downloads, shadow DOM, cookies, and forms, and produced text/layout-only PDFs and screenshots, but failed iframes, request interception (`page.route`), and 2D canvas ([edited](#edit)).
 - **Kitesurf (8/12)** passed request interception, 2D canvas, and full visual screenshots, but failed element bounding-box position, iframes, file downloads, and Playwright's `page.pdf()`.
 - **Chromium (12/12)** passed all 12 checks.
 
@@ -134,10 +135,10 @@ Every Chrome-free engine has gaps, and they fail in different places (WebGL was 
 | type and submit a form | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> |
 | choose from a dropdown | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> |
 | element position (layout) | <span class="status-yes">yes</span> | <span class="status-no">no (wrong result)</span> | <span class="status-yes">yes</span> |
-| read inside an iframe | <span class="status-no">no (timeout)</span> | <span class="status-no">no (timeout)</span> | <span class="status-yes">yes</span> |
+| read inside an iframe | <span class="status-no">no (timeout)</span> ([edited](#edit)) | <span class="status-no">no (timeout)</span> | <span class="status-yes">yes</span> |
 | read inside shadow DOM | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> |
 | cookies kept per session | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> |
-| block a request | <span class="status-no">no (wrong result)</span> | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> |
+| block a request | <span class="status-no">no (wrong result)</span> ([edited](#edit)) | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> |
 | download a file | <span class="status-yes">yes</span> | <span class="status-no">no (timeout)</span> | <span class="status-yes">yes</span> |
 | draw on a 2D canvas | <span class="status-no">no (wrong result)</span> | <span class="status-yes">yes</span> | <span class="status-yes">yes</span> |
 | PDF | <span class="status-partial">partial (text/layout only)</span> | <span class="status-no">no (error)</span> | <span class="status-yes">yes</span> |
@@ -153,7 +154,7 @@ Several independent 2026 tests point in the same direction: Lightpanda's memory 
 
 ## When to use which
 
-- **Use Lightpanda** when your AI agent or scraper reads DOM/text/markdown at scale and memory or concurrency is your bottleneck. Unlike Obscura, it reached target content faster than full Chromium on 16 of 19 real sites (~2.2x faster per site) and used 82% less RAM with five pages open. Watch out for iframes, request blocking, 2D canvas, silent partial renders, and its single-context-per-process CDP limit.
+- **Use Lightpanda** when your AI agent or scraper reads DOM/text/markdown at scale and memory or concurrency is your bottleneck. Unlike Obscura, it reached target content faster than full Chromium on 16 of 19 real sites (~2.2x faster per site) and used 82% less RAM with five pages open. Watch out for iframes, request blocking ([edited](#edit)), 2D canvas, silent partial renders, and its single-context-per-process CDP limit.
 - **Use Cloudflare Kitesurf** on Cloudflare Workers if you want isolate-per-page security and visual rendering without managing Chrome containers. Locally via `workerd`, it is 3.4x slower than Chromium and adds nearly as much per-page RAM, so it makes little sense as a local Playwright drop-in today.
 - **Stay on Chromium / `chrome-headless-shell`** when you need full web compatibility (iframes, complex SPAs, downloads, reliable rendering) on arbitrary sites you do not control.
 
@@ -163,3 +164,28 @@ Several independent 2026 tests point in the same direction: Lightpanda's memory 
 - Cloudflare Kitesurf: [github.com/cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) (`ghcr.io/cloudflare/kitesurf:latest`, `linux/arm64` digest `sha256:a0c167df478d50d7b8170eb8c0eef71eed0c5e6347b38cf0209485e5492c04b6`, `workerd 2026-11-23`)
 - Chromium: Debian 13 `/usr/bin/chromium` (`154.0.8037.92`)
 - Test scripts, URL/selector list, and raw JSONL results: [_code/ai-browsers-benchmark/](https://github.com/pawelmhm/pawelmhm.github.io/tree/master/_code/ai-browsers-benchmark)
+
+### _EDIT_ (27/12/2026)
+{: #edit}
+
+After publishing I looked into why Lightpanda is so fast, and found two things this post got wrong or left out. The text above is unchanged, apart from the "edited" links.
+
+**1. Lightpanda does support iframes and request blocking.**
+
+- **Iframes** are off by default. With `lightpanda serve --load-resources iframe` the iframe check passes.
+- **Request blocking** works on default settings. My check blocked the request for an iframe, which Lightpanda never sent, so there was nothing to block. When I blocked a `fetch()` call instead, it worked.
+
+The corrected score is 8 full and 2 partial of 12 on default settings, and 9 full and 2 partial with iframes on. Only 2D canvas still fails. (I reran these checks with the macOS build of the same version, 1.0.11.)
+
+**2. The speed and memory results are without stylesheets.** `lightpanda serve` doesn't download external stylesheets, images or iframes unless you ask for them, and I ran it with the defaults. Chromium loaded all of them.
+
+To see how much that matters, I ran the 24 websites again with stylesheets on (`--load-resources stylesheet`), three rounds each. This was on a MacBook with Chrome 159, not on the Raspberry Pi, so compare the rows with each other and not with the tables above:
+
+| 21 websites that worked in every browser | time to content compared with Chrome, median per site | faster than Chrome on |
+|---|--:|--:|
+| Lightpanda, default | 0.55x | 16 of 21 |
+| Lightpanda, stylesheets on | 0.84x | 13 of 21 |
+
+So part of Lightpanda's lead comes from skipping stylesheets. With them on, it was still ahead of Chrome on most sites, but by much less. Times for the same site varied a lot between rounds, so treat these as rough. I haven't measured memory with stylesheets on.
+
+If your agent only reads text, the defaults are probably what you want. If it needs to know what is visible on the page, turn stylesheets on. The script and the raw results are in the [test kit](https://github.com/pawelmhm/pawelmhm.github.io/tree/master/_code/ai-browsers-benchmark).
