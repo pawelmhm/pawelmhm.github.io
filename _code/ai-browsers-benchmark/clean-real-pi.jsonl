@@ -1,0 +1,219 @@
+{"mode":"real","at":"2026-12-27T17:10:48.035Z","engine":"lightpanda","page":"(start)","run":0,"start_ms":48}
+{"mode":"real","at":"2026-12-27T17:10:49.177Z","engine":"kitesurf","page":"(start)","run":0,"start_ms":1017}
+{"mode":"real","at":"2026-12-27T17:10:50.806Z","engine":"chromium","page":"(start)","run":0,"start_ms":838}
+{"mode":"real","at":"2026-12-27T17:10:51.617Z","engine":"lightpanda","page":"wikipedia","run":1,"ready":152,"load":269,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:10:57.059Z","engine":"kitesurf","page":"github-trending","run":1,"ready":5423,"load":5256,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:10:58.418Z","engine":"chromium","page":"svelte","run":1,"ready":490,"load":1138,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:05.595Z","engine":"kitesurf","page":"pypi","run":1,"ready":2666,"load":7142,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:06.941Z","engine":"chromium","page":"angular","run":1,"ready":527,"load":1108,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:07.668Z","engine":"lightpanda","page":"hackernews","run":1,"ready":703,"load":702,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:09.054Z","engine":"chromium","page":"books-shop","run":1,"ready":765,"load":1210,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:09.661Z","engine":"lightpanda","page":"lobsters","run":1,"ready":478,"load":586,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:12.610Z","engine":"kitesurf","page":"npm","run":1,"ready":2756,"load":2919,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:13.858Z","engine":"lightpanda","page":"bbc","run":1,"ready":141,"load":1131,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:16.707Z","engine":"kitesurf","page":"crates","run":1,"ready":2833,"load":1264,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:17.904Z","engine":"chromium","page":"quotes-js","run":1,"ready":997,"load":1005,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:20.020Z","engine":"kitesurf","page":"mdn","run":1,"ready":2092,"load":2048,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:21.505Z","engine":"chromium","page":"hn-search","run":1,"ready":1298,"load":1191,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:22.289Z","engine":"lightpanda","page":"guardian","run":1,"ready":239,"load":760,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:25.213Z","engine":"chromium","page":"coinmarketcap","run":1,"ready":756,"load":2216,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:27.457Z","engine":"lightpanda","page":"arstechnica","run":1,"ready":1144,"load":2167,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:28.347Z","engine":"kitesurf","page":"python-docs","run":1,"ready":844,"load":875,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:30.383Z","engine":"lightpanda","page":"npr","run":1,"ready":1311,"load":1992,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:33.469Z","engine":"kitesurf","page":"react-dev","run":1,"ready":1788,"load":2910,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:36.516Z","engine":"chromium","page":"ikea","run":1,"ready":1638,"load":2657,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:38.051Z","engine":"kitesurf","page":"vue","run":1,"ready":1221,"load":1493,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:46.931Z","engine":"chromium","page":"stackoverflow","run":1,"ready":null,"load":666,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 3160 chars"}
+{"mode":"real","at":"2026-12-27T17:11:48.090Z","engine":"lightpanda","page":"github","run":1,"ready":550,"load":1065,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:48.892Z","engine":"chromium","page":"wikipedia","run":1,"ready":526,"load":597,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:49.273Z","engine":"lightpanda","page":"github-trending","run":1,"ready":73,"load":354,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:50.658Z","engine":"kitesurf","page":"svelte","run":1,"ready":1083,"load":1374,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:51.271Z","engine":"lightpanda","page":"pypi","run":1,"ready":332,"load":596,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:11:54.940Z","engine":"kitesurf","page":"angular","run":1,"ready":1662,"load":3640,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:03.869Z","engine":"chromium","page":"hackernews","run":1,"ready":null,"load":744,"ok":false,"status":503,"saw":"Hacker News | 85 chars"}
+{"mode":"real","at":"2026-12-27T17:12:06.658Z","engine":"kitesurf","page":"books-shop","run":1,"ready":2507,"load":2763,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:07.697Z","engine":"chromium","page":"lobsters","run":1,"ready":455,"load":874,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:08.629Z","engine":"lightpanda","page":"npm","run":1,"ready":899,"load":851,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:10.992Z","engine":"chromium","page":"bbc","run":1,"ready":229,"load":2162,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:11.763Z","engine":"lightpanda","page":"crates","run":1,"ready":746,"load":288,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:13.350Z","engine":"kitesurf","page":"quotes-js","run":1,"ready":1508,"load":1571,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:13.601Z","engine":"lightpanda","page":"mdn","run":1,"ready":141,"load":238,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:23.062Z","engine":"kitesurf","page":"hn-search","run":1,"ready":null,"load":1441,"ok":false,"status":200,"saw":"Hacker News Search powered by Algolia | 0 chars"}
+{"mode":"real","at":"2026-12-27T17:12:25.318Z","engine":"chromium","page":"guardian","run":1,"ready":604,"load":2014,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:48.669Z","engine":"kitesurf","page":"coinmarketcap","run":1,"ready":14290,"load":20331,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:52.570Z","engine":"chromium","page":"arstechnica","run":1,"ready":712,"load":3545,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:12:52.831Z","engine":"lightpanda","page":"python-docs","run":1,"ready":238,"load":237,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:00.240Z","engine":"chromium","page":"npr","run":1,"ready":2856,"load":6864,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:00.747Z","engine":"lightpanda","page":"react-dev","run":1,"ready":145,"load":433,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:13.118Z","engine":"kitesurf","page":"ikea","run":1,"ready":12127,"load":12195,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:13.410Z","engine":"lightpanda","page":"vue","run":1,"ready":140,"load":231,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:25.613Z","engine":"kitesurf","page":"stackoverflow","run":1,"ready":null,"load":4177,"ok":false,"status":403,"saw":"Just a moment... | 266 chars"}
+{"mode":"real","at":"2026-12-27T17:13:27.151Z","engine":"chromium","page":"github","run":1,"ready":896,"load":1282,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:29.256Z","engine":"kitesurf","page":"wikipedia","run":1,"ready":999,"load":2089,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:30.503Z","engine":"chromium","page":"github-trending","run":1,"ready":863,"load":1068,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:30.794Z","engine":"lightpanda","page":"svelte","run":1,"ready":146,"load":270,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:35.764Z","engine":"chromium","page":"pypi","run":1,"ready":553,"load":4747,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:36.301Z","engine":"lightpanda","page":"angular","run":1,"ready":95,"load":446,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:38.120Z","engine":"kitesurf","page":"hackernews","run":1,"ready":1451,"load":1808,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:38.936Z","engine":"lightpanda","page":"books-shop","run":1,"ready":805,"load":805,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:40.621Z","engine":"kitesurf","page":"lobsters","run":1,"ready":1513,"load":1669,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:13:49.660Z","engine":"chromium","page":"npm","run":1,"ready":null,"load":839,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T17:13:58.436Z","engine":"kitesurf","page":"bbc","run":1,"ready":6698,"load":8712,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:00.187Z","engine":"chromium","page":"crates","run":1,"ready":1545,"load":662,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:00.906Z","engine":"lightpanda","page":"quotes-js","run":1,"ready":690,"load":690,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:01.767Z","engine":"chromium","page":"mdn","run":1,"ready":315,"load":676,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:02.637Z","engine":"lightpanda","page":"hn-search","run":1,"ready":846,"load":559,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:07.480Z","engine":"kitesurf","page":"guardian","run":1,"ready":4280,"load":4832,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:09.068Z","engine":"lightpanda","page":"coinmarketcap","run":1,"ready":220,"load":1081,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:19.584Z","engine":"kitesurf","page":"arstechnica","run":1,"ready":2966,"load":10505,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:20.262Z","engine":"chromium","page":"python-docs","run":1,"ready":428,"load":477,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:28.828Z","engine":"kitesurf","page":"npr","run":1,"ready":null,"load":521,"ok":false,"status":403,"saw":"Access Denied | 193 chars"}
+{"mode":"real","at":"2026-12-27T17:14:30.166Z","engine":"chromium","page":"react-dev","run":1,"ready":590,"load":1102,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:33.588Z","engine":"lightpanda","page":"ikea","run":1,"ready":2486,"load":3378,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:34.456Z","engine":"chromium","page":"vue","run":1,"ready":547,"load":705,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:42.736Z","engine":"lightpanda","page":"stackoverflow","run":1,"ready":null,"load":241,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 4799 chars"}
+{"mode":"real","at":"2026-12-27T17:14:45.182Z","engine":"kitesurf","page":"github","run":1,"ready":2366,"load":2351,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:45.488Z","engine":"lightpanda","page":"wikipedia","run":2,"ready":150,"load":258,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:47.908Z","engine":"kitesurf","page":"github-trending","run":2,"ready":2297,"load":2281,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:48.762Z","engine":"chromium","page":"svelte","run":2,"ready":577,"load":693,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:51.267Z","engine":"kitesurf","page":"pypi","run":2,"ready":1896,"load":2480,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:52.429Z","engine":"chromium","page":"angular","run":2,"ready":514,"load":918,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:53.190Z","engine":"lightpanda","page":"hackernews","run":2,"ready":741,"load":740,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:54.379Z","engine":"chromium","page":"books-shop","run":2,"ready":555,"load":1025,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:54.933Z","engine":"lightpanda","page":"lobsters","run":2,"ready":424,"load":539,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:57.446Z","engine":"kitesurf","page":"npm","run":2,"ready":2378,"load":2499,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:14:58.138Z","engine":"lightpanda","page":"bbc","run":2,"ready":275,"load":678,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:00.328Z","engine":"kitesurf","page":"crates","run":2,"ready":2174,"load":969,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:01.500Z","engine":"chromium","page":"quotes-js","run":2,"ready":999,"load":1005,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:03.361Z","engine":"kitesurf","page":"mdn","run":2,"ready":1840,"load":1800,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:06.884Z","engine":"chromium","page":"hn-search","run":2,"ready":2443,"load":3348,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:07.564Z","engine":"lightpanda","page":"guardian","run":2,"ready":178,"load":654,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:10.405Z","engine":"chromium","page":"coinmarketcap","run":2,"ready":573,"load":2155,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:12.446Z","engine":"lightpanda","page":"arstechnica","run":2,"ready":751,"load":2001,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:13.309Z","engine":"kitesurf","page":"python-docs","run":2,"ready":819,"load":853,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:15.137Z","engine":"lightpanda","page":"npr","run":2,"ready":1257,"load":1802,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:17.772Z","engine":"kitesurf","page":"react-dev","run":2,"ready":1843,"load":2624,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:20.656Z","engine":"chromium","page":"ikea","run":2,"ready":1540,"load":2537,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:22.278Z","engine":"kitesurf","page":"vue","run":2,"ready":1108,"load":1595,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:31.312Z","engine":"chromium","page":"stackoverflow","run":2,"ready":null,"load":846,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 3160 chars"}
+{"mode":"real","at":"2026-12-27T17:15:41.562Z","engine":"lightpanda","page":"github","run":2,"ready":9615,"load":10155,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:42.400Z","engine":"chromium","page":"wikipedia","run":2,"ready":584,"load":628,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:51.648Z","engine":"lightpanda","page":"github-trending","run":2,"ready":8933,"load":9225,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:53.061Z","engine":"kitesurf","page":"svelte","run":2,"ready":1065,"load":1402,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:53.669Z","engine":"lightpanda","page":"pypi","run":2,"ready":307,"load":592,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:15:56.731Z","engine":"kitesurf","page":"angular","run":2,"ready":1473,"load":3043,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:05.782Z","engine":"chromium","page":"hackernews","run":2,"ready":null,"load":850,"ok":false,"status":503,"saw":"Hacker News | 85 chars"}
+{"mode":"real","at":"2026-12-27T17:16:08.280Z","engine":"kitesurf","page":"books-shop","run":2,"ready":2338,"load":2475,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:09.347Z","engine":"chromium","page":"lobsters","run":2,"ready":505,"load":896,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:10.283Z","engine":"lightpanda","page":"npm","run":2,"ready":909,"load":862,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:12.502Z","engine":"chromium","page":"bbc","run":2,"ready":583,"load":2032,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:13.145Z","engine":"lightpanda","page":"crates","run":2,"ready":614,"load":388,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:14.720Z","engine":"kitesurf","page":"quotes-js","run":2,"ready":1499,"load":1564,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:14.953Z","engine":"lightpanda","page":"mdn","run":2,"ready":112,"load":223,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:24.291Z","engine":"kitesurf","page":"hn-search","run":2,"ready":null,"load":1298,"ok":false,"status":200,"saw":"Hacker News Search powered by Algolia | 0 chars"}
+{"mode":"real","at":"2026-12-27T17:16:26.509Z","engine":"chromium","page":"guardian","run":2,"ready":449,"load":1994,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:49.078Z","engine":"kitesurf","page":"coinmarketcap","run":2,"ready":14015,"load":19547,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:52.693Z","engine":"chromium","page":"arstechnica","run":2,"ready":794,"load":3243,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:52.867Z","engine":"lightpanda","page":"python-docs","run":2,"ready":155,"load":154,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:59.161Z","engine":"chromium","page":"npr","run":2,"ready":2259,"load":5797,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:16:59.797Z","engine":"lightpanda","page":"react-dev","run":2,"ready":181,"load":601,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:13.114Z","engine":"kitesurf","page":"ikea","run":2,"ready":13182,"load":12532,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:13.440Z","engine":"lightpanda","page":"vue","run":2,"ready":138,"load":313,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:22.818Z","engine":"kitesurf","page":"stackoverflow","run":2,"ready":null,"load":1344,"ok":false,"status":403,"saw":"Just a moment... | 266 chars"}
+{"mode":"real","at":"2026-12-27T17:17:24.330Z","engine":"chromium","page":"github","run":2,"ready":857,"load":1266,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:26.341Z","engine":"kitesurf","page":"wikipedia","run":2,"ready":990,"load":1991,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:27.649Z","engine":"chromium","page":"github-trending","run":2,"ready":869,"load":1064,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:27.929Z","engine":"lightpanda","page":"svelte","run":2,"ready":143,"load":259,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:32.545Z","engine":"chromium","page":"pypi","run":2,"ready":511,"load":4406,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:33.101Z","engine":"lightpanda","page":"angular","run":2,"ready":92,"load":463,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:34.804Z","engine":"kitesurf","page":"hackernews","run":2,"ready":1360,"load":1693,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:35.620Z","engine":"lightpanda","page":"books-shop","run":2,"ready":806,"load":805,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:37.343Z","engine":"kitesurf","page":"lobsters","run":2,"ready":1559,"load":1709,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:46.332Z","engine":"chromium","page":"npm","run":2,"ready":null,"load":804,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T17:17:54.807Z","engine":"kitesurf","page":"bbc","run":2,"ready":6502,"load":8446,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:56.285Z","engine":"chromium","page":"crates","run":2,"ready":1254,"load":646,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:56.994Z","engine":"lightpanda","page":"quotes-js","run":2,"ready":687,"load":686,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:57.823Z","engine":"chromium","page":"mdn","run":2,"ready":336,"load":660,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:17:58.771Z","engine":"lightpanda","page":"hn-search","run":2,"ready":926,"load":557,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:03.471Z","engine":"kitesurf","page":"guardian","run":2,"ready":3840,"load":4688,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:05.026Z","engine":"lightpanda","page":"coinmarketcap","run":2,"ready":112,"load":1049,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:14.720Z","engine":"kitesurf","page":"arstechnica","run":2,"ready":2501,"load":9323,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:15.350Z","engine":"chromium","page":"python-docs","run":2,"ready":439,"load":469,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:23.934Z","engine":"kitesurf","page":"npr","run":2,"ready":null,"load":544,"ok":false,"status":403,"saw":"Access Denied | 193 chars"}
+{"mode":"real","at":"2026-12-27T17:18:25.226Z","engine":"chromium","page":"react-dev","run":2,"ready":438,"load":1080,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:28.249Z","engine":"lightpanda","page":"ikea","run":2,"ready":2138,"load":2982,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:29.126Z","engine":"chromium","page":"vue","run":2,"ready":513,"load":710,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:37.398Z","engine":"lightpanda","page":"stackoverflow","run":2,"ready":null,"load":221,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 4799 chars"}
+{"mode":"real","at":"2026-12-27T17:18:40.572Z","engine":"kitesurf","page":"github","run":2,"ready":2515,"load":2301,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:40.850Z","engine":"lightpanda","page":"wikipedia","run":3,"ready":138,"load":242,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:43.237Z","engine":"kitesurf","page":"github-trending","run":3,"ready":2366,"load":2295,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:44.106Z","engine":"chromium","page":"svelte","run":3,"ready":557,"load":708,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:50.939Z","engine":"kitesurf","page":"pypi","run":3,"ready":1956,"load":6814,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:52.172Z","engine":"chromium","page":"angular","run":3,"ready":328,"load":1041,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:53.075Z","engine":"lightpanda","page":"hackernews","run":3,"ready":873,"load":872,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:54.344Z","engine":"chromium","page":"books-shop","run":3,"ready":556,"load":1083,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:54.903Z","engine":"lightpanda","page":"lobsters","run":3,"ready":422,"load":539,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:57.304Z","engine":"kitesurf","page":"npm","run":3,"ready":2312,"load":2388,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:18:58.123Z","engine":"lightpanda","page":"bbc","run":3,"ready":353,"load":805,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:00.249Z","engine":"kitesurf","page":"crates","run":3,"ready":2111,"load":982,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:01.310Z","engine":"chromium","page":"quotes-js","run":3,"ready":877,"load":873,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:03.169Z","engine":"kitesurf","page":"mdn","run":3,"ready":1840,"load":1799,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:04.560Z","engine":"chromium","page":"hn-search","run":3,"ready":1080,"load":1187,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:05.287Z","engine":"lightpanda","page":"guardian","run":3,"ready":227,"load":705,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:08.108Z","engine":"chromium","page":"coinmarketcap","run":3,"ready":851,"load":2105,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:10.115Z","engine":"lightpanda","page":"arstechnica","run":3,"ready":843,"load":1972,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:10.986Z","engine":"kitesurf","page":"python-docs","run":3,"ready":819,"load":860,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:12.928Z","engine":"lightpanda","page":"npr","run":3,"ready":1002,"load":1707,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:15.619Z","engine":"kitesurf","page":"react-dev","run":3,"ready":1827,"load":2681,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:18.724Z","engine":"chromium","page":"ikea","run":3,"ready":1546,"load":2886,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:20.270Z","engine":"kitesurf","page":"vue","run":3,"ready":1226,"load":1504,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:29.015Z","engine":"chromium","page":"stackoverflow","run":3,"ready":null,"load":560,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 3160 chars"}
+{"mode":"real","at":"2026-12-27T17:19:29.737Z","engine":"lightpanda","page":"github","run":3,"ready":127,"load":630,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:30.522Z","engine":"chromium","page":"wikipedia","run":3,"ready":437,"load":596,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:30.895Z","engine":"lightpanda","page":"github-trending","run":3,"ready":68,"load":345,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:32.288Z","engine":"kitesurf","page":"svelte","run":3,"ready":1098,"load":1377,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:33.041Z","engine":"lightpanda","page":"pypi","run":3,"ready":367,"load":738,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:36.098Z","engine":"kitesurf","page":"angular","run":3,"ready":1450,"load":3036,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:45.252Z","engine":"chromium","page":"hackernews","run":3,"ready":null,"load":976,"ok":false,"status":503,"saw":"Hacker News | 85 chars"}
+{"mode":"real","at":"2026-12-27T17:19:47.717Z","engine":"kitesurf","page":"books-shop","run":3,"ready":2292,"load":2438,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:48.710Z","engine":"chromium","page":"lobsters","run":3,"ready":452,"load":831,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:49.623Z","engine":"lightpanda","page":"npm","run":3,"ready":880,"load":834,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:51.840Z","engine":"chromium","page":"bbc","run":3,"ready":451,"load":1995,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:52.368Z","engine":"lightpanda","page":"crates","run":3,"ready":505,"load":322,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:53.915Z","engine":"kitesurf","page":"quotes-js","run":3,"ready":1474,"load":1537,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:19:54.134Z","engine":"lightpanda","page":"mdn","run":3,"ready":112,"load":207,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:20:03.396Z","engine":"kitesurf","page":"hn-search","run":3,"ready":null,"load":1243,"ok":false,"status":200,"saw":"Hacker News Search powered by Algolia | 0 chars"}
+{"mode":"real","at":"2026-12-27T17:20:05.565Z","engine":"chromium","page":"guardian","run":3,"ready":514,"load":1952,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:20:28.139Z","engine":"kitesurf","page":"coinmarketcap","run":3,"ready":14200,"load":19553,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:20:31.642Z","engine":"chromium","page":"arstechnica","run":3,"ready":894,"load":3118,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:20:31.894Z","engine":"lightpanda","page":"python-docs","run":3,"ready":216,"load":215,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:20:39.991Z","engine":"chromium","page":"npr","run":3,"ready":4166,"load":7739,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:20:40.548Z","engine":"lightpanda","page":"react-dev","run":3,"ready":198,"load":525,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:20:53.404Z","engine":"kitesurf","page":"ikea","run":3,"ready":12704,"load":12041,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:20:53.820Z","engine":"lightpanda","page":"vue","run":3,"ready":137,"load":399,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:03.242Z","engine":"kitesurf","page":"stackoverflow","run":3,"ready":null,"load":1401,"ok":false,"status":403,"saw":"Just a moment... | 266 chars"}
+{"mode":"real","at":"2026-12-27T17:21:04.782Z","engine":"chromium","page":"github","run":3,"ready":1257,"load":1265,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:06.712Z","engine":"kitesurf","page":"wikipedia","run":3,"ready":1002,"load":1904,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:08.095Z","engine":"chromium","page":"github-trending","run":3,"ready":856,"load":1079,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:08.508Z","engine":"lightpanda","page":"svelte","run":3,"ready":141,"load":394,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:10.175Z","engine":"chromium","page":"pypi","run":3,"ready":507,"load":1452,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:10.719Z","engine":"lightpanda","page":"angular","run":3,"ready":114,"load":451,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:12.470Z","engine":"kitesurf","page":"hackernews","run":3,"ready":1386,"load":1741,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:13.286Z","engine":"lightpanda","page":"books-shop","run":3,"ready":804,"load":803,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:14.976Z","engine":"kitesurf","page":"lobsters","run":3,"ready":1533,"load":1678,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:23.966Z","engine":"chromium","page":"npm","run":3,"ready":null,"load":796,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T17:21:32.990Z","engine":"kitesurf","page":"bbc","run":3,"ready":7098,"load":8992,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:34.571Z","engine":"chromium","page":"crates","run":3,"ready":1340,"load":521,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:35.323Z","engine":"lightpanda","page":"quotes-js","run":3,"ready":733,"load":733,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:36.089Z","engine":"chromium","page":"mdn","run":3,"ready":333,"load":602,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:36.988Z","engine":"lightpanda","page":"hn-search","run":3,"ready":880,"load":589,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:41.804Z","engine":"kitesurf","page":"guardian","run":3,"ready":3371,"load":4791,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:43.297Z","engine":"lightpanda","page":"coinmarketcap","run":3,"ready":121,"load":990,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:54.322Z","engine":"kitesurf","page":"arstechnica","run":3,"ready":3614,"load":11013,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:21:55.007Z","engine":"chromium","page":"python-docs","run":3,"ready":484,"load":495,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:22:03.588Z","engine":"kitesurf","page":"npr","run":3,"ready":null,"load":527,"ok":false,"status":403,"saw":"Access Denied | 193 chars"}
+{"mode":"real","at":"2026-12-27T17:22:04.927Z","engine":"chromium","page":"react-dev","run":3,"ready":522,"load":1116,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:22:07.828Z","engine":"lightpanda","page":"ikea","run":3,"ready":2033,"load":2855,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:22:08.690Z","engine":"chromium","page":"vue","run":3,"ready":521,"load":705,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T17:22:16.962Z","engine":"lightpanda","page":"stackoverflow","run":3,"ready":null,"load":232,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 4799 chars"}
+{"mode":"real","at":"2026-12-27T17:22:19.266Z","engine":"kitesurf","page":"github","run":3,"ready":2238,"load":2272,"ok":true,"status":200}

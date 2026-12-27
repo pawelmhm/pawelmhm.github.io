@@ -1,0 +1,391 @@
+{"mode":"cold","at":"2026-12-27T13:26:09.950Z","engine":"chromium","page":"static","run":1,"ms":678,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:10.660Z","engine":"chromium","page":"js+fetch","run":1,"ms":701,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:10.690Z","engine":"lightpanda","page":"static","run":1,"ms":19,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:10.710Z","engine":"lightpanda","page":"js+fetch","run":1,"ms":20,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:10.729Z","engine":"lightpanda","page":"static","run":2,"ms":18,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:10.750Z","engine":"lightpanda","page":"js+fetch","run":2,"ms":20,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:11.438Z","engine":"chromium","page":"static","run":2,"ms":688,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:12.178Z","engine":"chromium","page":"js+fetch","run":2,"ms":733,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:12.821Z","engine":"chromium","page":"static","run":3,"ms":636,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:13.552Z","engine":"chromium","page":"js+fetch","run":3,"ms":725,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:13.576Z","engine":"lightpanda","page":"static","run":3,"ms":18,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:13.596Z","engine":"lightpanda","page":"js+fetch","run":3,"ms":19,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:13.614Z","engine":"lightpanda","page":"static","run":4,"ms":18,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:13.635Z","engine":"lightpanda","page":"js+fetch","run":4,"ms":20,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:14.323Z","engine":"chromium","page":"static","run":4,"ms":688,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:15.052Z","engine":"chromium","page":"js+fetch","run":4,"ms":722,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:15.746Z","engine":"chromium","page":"static","run":5,"ms":688,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:16.530Z","engine":"chromium","page":"js+fetch","run":5,"ms":778,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:16.553Z","engine":"lightpanda","page":"static","run":5,"ms":18,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:16.572Z","engine":"lightpanda","page":"js+fetch","run":5,"ms":19,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:16.590Z","engine":"lightpanda","page":"static","run":6,"ms":17,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:16.610Z","engine":"lightpanda","page":"js+fetch","run":6,"ms":19,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:17.273Z","engine":"chromium","page":"static","run":6,"ms":663,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:17.952Z","engine":"chromium","page":"js+fetch","run":6,"ms":673,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:18.622Z","engine":"chromium","page":"static","run":7,"ms":664,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:19.338Z","engine":"chromium","page":"js+fetch","run":7,"ms":711,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:19.362Z","engine":"lightpanda","page":"static","run":7,"ms":18,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:19.381Z","engine":"lightpanda","page":"js+fetch","run":7,"ms":19,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:19.400Z","engine":"lightpanda","page":"static","run":8,"ms":18,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:19.419Z","engine":"lightpanda","page":"js+fetch","run":8,"ms":19,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:20.114Z","engine":"chromium","page":"static","run":8,"ms":694,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:20.839Z","engine":"chromium","page":"js+fetch","run":8,"ms":720,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:21.482Z","engine":"chromium","page":"static","run":9,"ms":636,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:22.226Z","engine":"chromium","page":"js+fetch","run":9,"ms":738,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:22.249Z","engine":"lightpanda","page":"static","run":9,"ms":18,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:22.269Z","engine":"lightpanda","page":"js+fetch","run":9,"ms":19,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:22.287Z","engine":"lightpanda","page":"static","run":10,"ms":18,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:22.306Z","engine":"lightpanda","page":"js+fetch","run":10,"ms":19,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:22.998Z","engine":"chromium","page":"static","run":10,"ms":692,"ok":true}
+{"mode":"cold","at":"2026-12-27T13:26:23.749Z","engine":"chromium","page":"js+fetch","run":10,"ms":745,"ok":true}
+{"mode":"warm","at":"2026-12-27T13:26:24.567Z","engine":"lightpanda","page":"(start)","run":0,"start_ms":50}
+{"mode":"warm","at":"2026-12-27T13:26:25.668Z","engine":"kitesurf","page":"(start)","run":0,"start_ms":1001}
+{"mode":"warm","at":"2026-12-27T13:26:26.728Z","engine":"chromium","page":"(start)","run":0,"start_ms":316}
+{"mode":"warm","at":"2026-12-27T13:26:27.232Z","engine":"lightpanda","page":"static","run":1,"ready":39,"load":32,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:27.831Z","engine":"kitesurf","page":"js+fetch","run":1,"ready":575,"load":547,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:28.128Z","engine":"chromium","page":"static","run":1,"ready":96,"load":78,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:28.423Z","engine":"kitesurf","page":"static","run":1,"ready":262,"load":255,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:28.727Z","engine":"chromium","page":"js+fetch","run":1,"ready":121,"load":65,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:28.767Z","engine":"lightpanda","page":"js+fetch","run":1,"ready":16,"load":11,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:29.041Z","engine":"chromium","page":"static","run":2,"ready":86,"load":58,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:29.084Z","engine":"lightpanda","page":"static","run":2,"ready":13,"load":8,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:29.401Z","engine":"kitesurf","page":"js+fetch","run":2,"ready":293,"load":264,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:29.430Z","engine":"lightpanda","page":"js+fetch","run":2,"ready":14,"load":9,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:29.719Z","engine":"kitesurf","page":"static","run":2,"ready":275,"load":268,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:30.056Z","engine":"chromium","page":"js+fetch","run":2,"ready":146,"load":106,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:30.612Z","engine":"kitesurf","page":"js+fetch","run":3,"ready":528,"load":502,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:30.894Z","engine":"chromium","page":"static","run":3,"ready":87,"load":70,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:30.929Z","engine":"lightpanda","page":"static","run":3,"ready":11,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:31.200Z","engine":"chromium","page":"js+fetch","run":3,"ready":96,"load":66,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:31.231Z","engine":"lightpanda","page":"js+fetch","run":3,"ready":12,"load":9,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:31.747Z","engine":"kitesurf","page":"static","run":3,"ready":499,"load":495,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:31.769Z","engine":"lightpanda","page":"static","run":4,"ready":10,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:32.313Z","engine":"kitesurf","page":"js+fetch","run":4,"ready":532,"load":507,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:32.584Z","engine":"chromium","page":"static","run":4,"ready":91,"load":79,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:33.091Z","engine":"kitesurf","page":"static","run":4,"ready":484,"load":480,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:33.383Z","engine":"chromium","page":"js+fetch","run":4,"ready":114,"load":73,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:33.418Z","engine":"lightpanda","page":"js+fetch","run":4,"ready":11,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:33.706Z","engine":"chromium","page":"static","run":5,"ready":74,"load":57,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:33.743Z","engine":"lightpanda","page":"static","run":5,"ready":11,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:34.276Z","engine":"kitesurf","page":"js+fetch","run":5,"ready":518,"load":495,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:34.303Z","engine":"lightpanda","page":"js+fetch","run":5,"ready":12,"load":8,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:34.822Z","engine":"kitesurf","page":"static","run":5,"ready":506,"load":502,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:35.121Z","engine":"chromium","page":"js+fetch","run":5,"ready":108,"load":76,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:35.653Z","engine":"kitesurf","page":"js+fetch","run":6,"ready":510,"load":487,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:35.900Z","engine":"chromium","page":"static","run":6,"ready":82,"load":69,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:35.939Z","engine":"lightpanda","page":"static","run":6,"ready":14,"load":9,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:36.230Z","engine":"chromium","page":"js+fetch","run":6,"ready":117,"load":70,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:36.270Z","engine":"lightpanda","page":"js+fetch","run":6,"ready":12,"load":9,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:36.782Z","engine":"kitesurf","page":"static","run":6,"ready":488,"load":482,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:36.807Z","engine":"lightpanda","page":"static","run":7,"ready":10,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:37.322Z","engine":"kitesurf","page":"js+fetch","run":7,"ready":502,"load":477,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:37.593Z","engine":"chromium","page":"static","run":7,"ready":83,"load":60,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:38.106Z","engine":"kitesurf","page":"static","run":7,"ready":484,"load":477,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:38.380Z","engine":"chromium","page":"js+fetch","run":7,"ready":115,"load":81,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:38.419Z","engine":"lightpanda","page":"js+fetch","run":7,"ready":14,"load":9,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:38.675Z","engine":"chromium","page":"static","run":8,"ready":74,"load":65,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:38.704Z","engine":"lightpanda","page":"static","run":8,"ready":10,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:39.241Z","engine":"kitesurf","page":"js+fetch","run":8,"ready":521,"load":497,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:39.261Z","engine":"lightpanda","page":"js+fetch","run":8,"ready":9,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:39.760Z","engine":"kitesurf","page":"static","run":8,"ready":487,"load":481,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:40.019Z","engine":"chromium","page":"js+fetch","run":8,"ready":73,"load":61,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:40.563Z","engine":"kitesurf","page":"js+fetch","run":9,"ready":519,"load":497,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:40.807Z","engine":"chromium","page":"static","run":9,"ready":73,"load":51,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:40.853Z","engine":"lightpanda","page":"static","run":9,"ready":12,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:41.151Z","engine":"chromium","page":"js+fetch","run":9,"ready":110,"load":60,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:41.183Z","engine":"lightpanda","page":"js+fetch","run":9,"ready":11,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:41.672Z","engine":"kitesurf","page":"static","run":9,"ready":474,"load":469,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:41.692Z","engine":"lightpanda","page":"static","run":10,"ready":9,"load":5,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:41.976Z","engine":"kitesurf","page":"js+fetch","run":10,"ready":273,"load":250,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:42.229Z","engine":"chromium","page":"static","run":10,"ready":91,"load":83,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:42.748Z","engine":"kitesurf","page":"static","run":10,"ready":491,"load":483,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:43.008Z","engine":"chromium","page":"js+fetch","run":10,"ready":86,"load":73,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:43.041Z","engine":"lightpanda","page":"js+fetch","run":10,"ready":10,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:43.326Z","engine":"chromium","page":"static","run":11,"ready":101,"load":74,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:43.359Z","engine":"lightpanda","page":"static","run":11,"ready":10,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:43.890Z","engine":"kitesurf","page":"js+fetch","run":11,"ready":517,"load":495,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:43.909Z","engine":"lightpanda","page":"js+fetch","run":11,"ready":9,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:44.400Z","engine":"kitesurf","page":"static","run":11,"ready":481,"load":477,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:44.700Z","engine":"chromium","page":"js+fetch","run":11,"ready":128,"load":67,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:45.282Z","engine":"kitesurf","page":"js+fetch","run":12,"ready":558,"load":514,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:45.535Z","engine":"chromium","page":"static","run":12,"ready":86,"load":69,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:45.574Z","engine":"lightpanda","page":"static","run":12,"ready":14,"load":10,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:45.889Z","engine":"chromium","page":"js+fetch","run":12,"ready":129,"load":60,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:45.922Z","engine":"lightpanda","page":"js+fetch","run":12,"ready":10,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:46.431Z","engine":"kitesurf","page":"static","run":12,"ready":491,"load":486,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:46.451Z","engine":"lightpanda","page":"static","run":13,"ready":9,"load":5,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:47.013Z","engine":"kitesurf","page":"js+fetch","run":13,"ready":551,"load":528,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:47.269Z","engine":"chromium","page":"static","run":13,"ready":91,"load":70,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:47.794Z","engine":"kitesurf","page":"static","run":13,"ready":496,"load":490,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:48.081Z","engine":"chromium","page":"js+fetch","run":13,"ready":115,"load":81,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:48.113Z","engine":"lightpanda","page":"js+fetch","run":13,"ready":11,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:48.388Z","engine":"chromium","page":"static","run":14,"ready":93,"load":79,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:48.422Z","engine":"lightpanda","page":"static","run":14,"ready":11,"load":8,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:48.982Z","engine":"kitesurf","page":"js+fetch","run":14,"ready":546,"load":522,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:49.001Z","engine":"lightpanda","page":"js+fetch","run":14,"ready":9,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:49.494Z","engine":"kitesurf","page":"static","run":14,"ready":482,"load":476,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:49.816Z","engine":"chromium","page":"js+fetch","run":14,"ready":127,"load":62,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:50.354Z","engine":"kitesurf","page":"js+fetch","run":15,"ready":518,"load":494,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:50.612Z","engine":"chromium","page":"static","run":15,"ready":103,"load":78,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:50.646Z","engine":"lightpanda","page":"static","run":15,"ready":11,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:50.934Z","engine":"chromium","page":"js+fetch","run":15,"ready":106,"load":65,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:50.980Z","engine":"lightpanda","page":"js+fetch","run":15,"ready":16,"load":12,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:51.472Z","engine":"kitesurf","page":"static","run":15,"ready":480,"load":475,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:51.492Z","engine":"lightpanda","page":"static","run":16,"ready":8,"load":5,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:52.019Z","engine":"kitesurf","page":"js+fetch","run":16,"ready":516,"load":492,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:52.269Z","engine":"chromium","page":"static","run":16,"ready":84,"load":68,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:52.797Z","engine":"kitesurf","page":"static","run":16,"ready":498,"load":493,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:53.104Z","engine":"chromium","page":"js+fetch","run":16,"ready":129,"load":70,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:53.133Z","engine":"lightpanda","page":"js+fetch","run":16,"ready":11,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:53.386Z","engine":"chromium","page":"static","run":17,"ready":77,"load":59,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:53.419Z","engine":"lightpanda","page":"static","run":17,"ready":10,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:53.709Z","engine":"kitesurf","page":"js+fetch","run":17,"ready":276,"load":251,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:53.728Z","engine":"lightpanda","page":"js+fetch","run":17,"ready":9,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:54.228Z","engine":"kitesurf","page":"static","run":17,"ready":489,"load":483,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:54.532Z","engine":"chromium","page":"js+fetch","run":17,"ready":128,"load":79,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:55.066Z","engine":"kitesurf","page":"js+fetch","run":18,"ready":516,"load":495,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:55.309Z","engine":"chromium","page":"static","run":18,"ready":87,"load":83,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:55.339Z","engine":"lightpanda","page":"static","run":18,"ready":9,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:55.622Z","engine":"chromium","page":"js+fetch","run":18,"ready":117,"load":84,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:55.654Z","engine":"lightpanda","page":"js+fetch","run":18,"ready":12,"load":11,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:55.921Z","engine":"kitesurf","page":"static","run":18,"ready":250,"load":244,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:55.943Z","engine":"lightpanda","page":"static","run":19,"ready":10,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:56.468Z","engine":"kitesurf","page":"js+fetch","run":19,"ready":516,"load":493,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:56.747Z","engine":"chromium","page":"static","run":19,"ready":110,"load":100,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:57.276Z","engine":"kitesurf","page":"static","run":19,"ready":507,"load":502,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:57.596Z","engine":"chromium","page":"js+fetch","run":19,"ready":132,"load":68,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:57.627Z","engine":"lightpanda","page":"js+fetch","run":19,"ready":10,"load":7,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:57.898Z","engine":"chromium","page":"static","run":20,"ready":95,"load":87,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:57.928Z","engine":"lightpanda","page":"static","run":20,"ready":10,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:58.450Z","engine":"kitesurf","page":"js+fetch","run":20,"ready":509,"load":488,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:58.469Z","engine":"lightpanda","page":"js+fetch","run":20,"ready":9,"load":6,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:58.970Z","engine":"kitesurf","page":"static","run":20,"ready":491,"load":486,"ok":true,"status":200}
+{"mode":"warm","at":"2026-12-27T13:26:59.268Z","engine":"chromium","page":"js+fetch","run":20,"ready":122,"load":59,"ok":true,"status":200}
+{"mode":"memory","at":"2026-12-27T13:27:25.444Z","engine":"kitesurf","run":1,"idle_mb":361,"five_pages_mb":880,"processes":1,"pages_ok":5}
+{"mode":"memory","at":"2026-12-27T13:27:35.787Z","engine":"chromium","run":1,"idle_mb":402,"five_pages_mb":991,"processes":16,"pages_ok":5}
+{"mode":"memory","at":"2026-12-27T13:27:42.472Z","engine":"lightpanda","run":1,"idle_mb":16,"five_pages_mb":174,"processes":1,"pages_ok":5}
+{"mode":"memory","at":"2026-12-27T13:27:55.149Z","engine":"chromium","run":2,"idle_mb":401,"five_pages_mb":944,"processes":16,"pages_ok":5}
+{"mode":"memory","at":"2026-12-27T13:28:02.325Z","engine":"lightpanda","run":2,"idle_mb":16,"five_pages_mb":175,"processes":1,"pages_ok":5}
+{"mode":"memory","at":"2026-12-27T13:28:46.603Z","engine":"kitesurf","run":2,"idle_mb":359,"five_pages_mb":866,"processes":1,"pages_ok":4}
+{"mode":"memory","at":"2026-12-27T13:28:54.767Z","engine":"lightpanda","run":3,"idle_mb":16,"five_pages_mb":170,"processes":1,"pages_ok":5}
+{"mode":"memory","at":"2026-12-27T13:29:22.358Z","engine":"kitesurf","run":3,"idle_mb":360,"five_pages_mb":838,"processes":1,"pages_ok":4}
+{"mode":"memory","at":"2026-12-27T13:29:41.325Z","engine":"chromium","run":3,"idle_mb":395,"five_pages_mb":747,"processes":14,"pages_ok":3}
+{"mode":"real","at":"2026-12-27T13:29:42.814Z","engine":"lightpanda","page":"(start)","run":0,"start_ms":94}
+{"mode":"real","at":"2026-12-27T13:29:44.562Z","engine":"kitesurf","page":"(start)","run":0,"start_ms":1576}
+{"mode":"real","at":"2026-12-27T13:29:46.159Z","engine":"chromium","page":"(start)","run":0,"start_ms":507}
+{"mode":"real","at":"2026-12-27T13:29:47.512Z","engine":"lightpanda","page":"wikipedia","run":1,"ready":207,"load":308,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:29:52.582Z","engine":"kitesurf","page":"github-trending","run":1,"ready":4494,"load":5050,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:29:56.430Z","engine":"chromium","page":"svelte","run":1,"ready":630,"load":3680,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:30:10.211Z","engine":"kitesurf","page":"pypi","run":1,"ready":13388,"load":13747,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:30:18.669Z","engine":"chromium","page":"angular","run":1,"ready":619,"load":8258,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:30:19.509Z","engine":"lightpanda","page":"hackernews","run":1,"ready":808,"load":807,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:30:20.732Z","engine":"chromium","page":"books-shop","run":1,"ready":579,"load":1044,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:30:21.296Z","engine":"lightpanda","page":"lobsters","run":1,"ready":431,"load":542,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:30:51.335Z","engine":"kitesurf","page":"npm","run":1,"ready":null,"load":25289,"ok":false,"status":403,"saw":" | 38 chars"}
+{"mode":"real","at":"2026-12-27T13:30:59.359Z","engine":"lightpanda","page":"bbc","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_TIMED_OUT at https://www.bbc.com/news","saw":" | 44 chars"}
+{"mode":"real","at":"2026-12-27T13:31:07.701Z","engine":"kitesurf","page":"crates","run":1,"ready":8326,"load":2044,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:31:14.440Z","engine":"chromium","page":"quotes-js","run":1,"ready":3496,"load":6579,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:31:27.590Z","engine":"kitesurf","page":"mdn","run":1,"ready":13124,"load":13076,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:31:28.923Z","engine":"chromium","page":"hn-search","run":1,"ready":1122,"load":1066,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:31:29.667Z","engine":"lightpanda","page":"guardian","run":1,"ready":204,"load":721,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:31:32.661Z","engine":"chromium","page":"coinmarketcap","run":1,"ready":1036,"load":2301,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:31:40.711Z","engine":"lightpanda","page":"arstechnica","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_TIMED_OUT at https://arstechnica.com/","saw":" | 44 chars"}
+{"mode":"real","at":"2026-12-27T13:31:43.956Z","engine":"kitesurf","page":"python-docs","run":1,"ready":3180,"load":3229,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:31:43.998Z","engine":"lightpanda","page":"npr","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://www.npr.org/","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:31:48.237Z","engine":"kitesurf","page":"react-dev","run":1,"ready":2819,"load":4227,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:07.327Z","engine":"chromium","page":"ikea","run":1,"ready":6815,"load":null,"ok":true,"error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T13:32:18.570Z","engine":"kitesurf","page":"vue","run":1,"ready":1300,"load":11220,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:27.758Z","engine":"chromium","page":"stackoverflow","run":1,"ready":null,"load":1003,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 1085 chars"}
+{"mode":"real","at":"2026-12-27T13:32:30.751Z","engine":"lightpanda","page":"github","run":1,"ready":129,"load":2962,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:34.687Z","engine":"chromium","page":"wikipedia","run":1,"ready":664,"load":3756,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:35.084Z","engine":"lightpanda","page":"github-trending","run":1,"ready":71,"load":364,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:36.445Z","engine":"kitesurf","page":"svelte","run":1,"ready":1176,"load":1332,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:38.956Z","engine":"lightpanda","page":"pypi","run":1,"ready":2119,"load":2495,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:51.233Z","engine":"kitesurf","page":"angular","run":1,"ready":4858,"load":12254,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:55.843Z","engine":"chromium","page":"hackernews","run":1,"ready":4099,"load":4443,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:32:56.120Z","engine":"kitesurf","page":"books-shop","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://books.toscrape.com/","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:32:57.127Z","engine":"chromium","page":"lobsters","run":1,"ready":466,"load":848,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:33:06.381Z","engine":"lightpanda","page":"npm","run":1,"ready":null,"load":1206,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T13:33:07.924Z","engine":"chromium","page":"bbc","run":1,"ready":494,"load":1141,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:33:08.481Z","engine":"lightpanda","page":"crates","run":1,"ready":537,"load":348,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:33:10.078Z","engine":"kitesurf","page":"quotes-js","run":1,"ready":1513,"load":1585,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:33:10.295Z","engine":"lightpanda","page":"mdn","run":1,"ready":115,"load":204,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:33:19.707Z","engine":"kitesurf","page":"hn-search","run":1,"ready":null,"load":1375,"ok":false,"status":200,"saw":"Hacker News Search powered by Algolia | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:33:20.221Z","engine":"chromium","page":"guardian","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://www.theguardian.com/international","saw":"www.theguardian.com | 117 chars"}
+{"mode":"real","at":"2026-12-27T13:33:48.452Z","engine":"kitesurf","page":"coinmarketcap","run":1,"ready":16207,"load":null,"ok":true,"error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T13:33:55.008Z","engine":"chromium","page":"arstechnica","run":1,"ready":2320,"load":6271,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:34:03.048Z","engine":"lightpanda","page":"python-docs","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_TIMED_OUT at https://docs.python.org/3/library/asyncio.html","saw":" | 44 chars"}
+{"mode":"real","at":"2026-12-27T13:34:25.221Z","engine":"chromium","page":"npr","run":1,"ready":17402,"load":21707,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:34:25.833Z","engine":"lightpanda","page":"react-dev","run":1,"ready":155,"load":577,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:34:38.822Z","engine":"kitesurf","page":"ikea","run":1,"ready":12847,"load":12558,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:34:39.151Z","engine":"lightpanda","page":"vue","run":1,"ready":138,"load":316,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:34:49.009Z","engine":"kitesurf","page":"stackoverflow","run":1,"ready":null,"load":1823,"ok":false,"status":403,"saw":"Just a moment... | 266 chars"}
+{"mode":"real","at":"2026-12-27T13:34:51.385Z","engine":"chromium","page":"github","run":1,"ready":1742,"load":2150,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:35:06.720Z","engine":"kitesurf","page":"wikipedia","run":1,"ready":4214,"load":15310,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:35:10.096Z","engine":"chromium","page":"github-trending","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://github.com/trending","saw":"github.com | 103 chars"}
+{"mode":"real","at":"2026-12-27T13:35:10.363Z","engine":"lightpanda","page":"svelte","run":1,"ready":139,"load":243,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:35:21.902Z","engine":"chromium","page":"pypi","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://pypi.org/project/requests/","saw":"pypi.org | 110 chars"}
+{"mode":"real","at":"2026-12-27T13:35:21.953Z","engine":"lightpanda","page":"angular","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://angular.dev/","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:35:23.728Z","engine":"kitesurf","page":"hackernews","run":1,"ready":1460,"load":1763,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:35:27.696Z","engine":"lightpanda","page":"books-shop","run":1,"ready":3654,"load":3956,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:35:28.042Z","engine":"kitesurf","page":"lobsters","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://lobste.rs/","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:35:38.484Z","engine":"chromium","page":"npm","run":1,"ready":null,"load":2136,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T13:36:03.303Z","engine":"kitesurf","page":"bbc","run":1,"ready":12793,"load":null,"ok":true,"error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T13:36:10.583Z","engine":"chromium","page":"crates","run":1,"ready":4901,"load":1950,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:36:18.632Z","engine":"lightpanda","page":"quotes-js","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_TIMED_OUT at https://quotes.toscrape.com/js/","saw":" | 44 chars"}
+{"mode":"real","at":"2026-12-27T13:36:20.247Z","engine":"chromium","page":"mdn","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://developer.mozilla.org/en-US/docs/Web/HTML","saw":"developer.mozilla.org | 125 chars"}
+{"mode":"real","at":"2026-12-27T13:36:23.291Z","engine":"lightpanda","page":"hn-search","run":1,"ready":3023,"load":2661,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:36:35.837Z","engine":"kitesurf","page":"guardian","run":1,"ready":4519,"load":12526,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:36:39.869Z","engine":"lightpanda","page":"coinmarketcap","run":1,"ready":2549,"load":3516,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:36:40.148Z","engine":"kitesurf","page":"arstechnica","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://arstechnica.com/","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:36:50.041Z","engine":"chromium","page":"python-docs","run":1,"ready":9161,"load":9665,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:36:58.611Z","engine":"kitesurf","page":"npr","run":1,"ready":null,"load":534,"ok":false,"status":403,"saw":"Access Denied | 193 chars"}
+{"mode":"real","at":"2026-12-27T13:36:59.957Z","engine":"chromium","page":"react-dev","run":1,"ready":559,"load":1138,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:03.131Z","engine":"lightpanda","page":"ikea","run":1,"ready":2269,"load":3128,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:04.090Z","engine":"chromium","page":"vue","run":1,"ready":582,"load":792,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:12.314Z","engine":"lightpanda","page":"stackoverflow","run":1,"ready":null,"load":194,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 4799 chars"}
+{"mode":"real","at":"2026-12-27T13:37:15.419Z","engine":"kitesurf","page":"github","run":1,"ready":2350,"load":2618,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:15.711Z","engine":"lightpanda","page":"wikipedia","run":2,"ready":140,"load":245,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:18.176Z","engine":"kitesurf","page":"github-trending","run":2,"ready":2390,"load":2313,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:19.039Z","engine":"chromium","page":"svelte","run":2,"ready":509,"load":702,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:21.618Z","engine":"kitesurf","page":"pypi","run":2,"ready":2064,"load":2556,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:23.713Z","engine":"chromium","page":"angular","run":2,"ready":637,"load":1887,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:27.915Z","engine":"lightpanda","page":"hackernews","run":2,"ready":4176,"load":4175,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:29.216Z","engine":"chromium","page":"books-shop","run":2,"ready":555,"load":1084,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:29.844Z","engine":"lightpanda","page":"lobsters","run":2,"ready":477,"load":611,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:32.625Z","engine":"kitesurf","page":"npm","run":2,"ready":2708,"load":2768,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:35.207Z","engine":"lightpanda","page":"bbc","run":2,"ready":198,"load":2570,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:38.552Z","engine":"kitesurf","page":"crates","run":2,"ready":3331,"load":1483,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:39.133Z","engine":"chromium","page":"quotes-js","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://quotes.toscrape.com/js/","saw":"quotes.toscrape.com | 107 chars"}
+{"mode":"real","at":"2026-12-27T13:37:39.410Z","engine":"kitesurf","page":"mdn","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://developer.mozilla.org/en-US/docs/Web/HTML","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:37:42.739Z","engine":"chromium","page":"hn-search","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://hn.algolia.com/?q=browser","saw":"hn.algolia.com | 109 chars"}
+{"mode":"real","at":"2026-12-27T13:37:44.989Z","engine":"lightpanda","page":"guardian","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://www.theguardian.com/international","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:37:52.072Z","engine":"chromium","page":"coinmarketcap","run":2,"ready":2437,"load":6353,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:54.036Z","engine":"lightpanda","page":"arstechnica","run":2,"ready":800,"load":1921,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:59.235Z","engine":"kitesurf","page":"python-docs","run":2,"ready":5161,"load":5187,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:37:59.303Z","engine":"lightpanda","page":"npr","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://www.npr.org/","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:38:01.338Z","engine":"kitesurf","page":"react-dev","run":2,"ready":1735,"load":2017,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:14.217Z","engine":"chromium","page":"ikea","run":2,"ready":1386,"load":12691,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:26.486Z","engine":"kitesurf","page":"vue","run":2,"ready":10916,"load":12229,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:35.387Z","engine":"chromium","page":"stackoverflow","run":2,"ready":null,"load":691,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 3160 chars"}
+{"mode":"real","at":"2026-12-27T13:38:36.180Z","engine":"lightpanda","page":"github","run":2,"ready":141,"load":705,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:37.000Z","engine":"chromium","page":"wikipedia","run":2,"ready":538,"load":623,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:37.407Z","engine":"lightpanda","page":"github-trending","run":2,"ready":76,"load":377,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:38.764Z","engine":"kitesurf","page":"svelte","run":2,"ready":1043,"load":1343,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:39.540Z","engine":"lightpanda","page":"pypi","run":2,"ready":274,"load":758,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:42.751Z","engine":"kitesurf","page":"angular","run":2,"ready":1516,"load":3199,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:51.767Z","engine":"chromium","page":"hackernews","run":2,"ready":null,"load":840,"ok":false,"status":503,"saw":"Hacker News | 85 chars"}
+{"mode":"real","at":"2026-12-27T13:38:54.393Z","engine":"kitesurf","page":"books-shop","run":2,"ready":2458,"load":2591,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:55.442Z","engine":"chromium","page":"lobsters","run":2,"ready":473,"load":867,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:56.339Z","engine":"lightpanda","page":"npm","run":2,"ready":864,"load":818,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:57.867Z","engine":"chromium","page":"bbc","run":2,"ready":981,"load":1099,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:38:58.904Z","engine":"lightpanda","page":"crates","run":2,"ready":1004,"load":397,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:00.448Z","engine":"kitesurf","page":"quotes-js","run":2,"ready":1467,"load":1532,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:00.685Z","engine":"lightpanda","page":"mdn","run":2,"ready":114,"load":223,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:10.108Z","engine":"kitesurf","page":"hn-search","run":2,"ready":null,"load":1386,"ok":false,"status":200,"saw":"Hacker News Search powered by Algolia | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:39:12.524Z","engine":"chromium","page":"guardian","run":2,"ready":362,"load":2162,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:24.366Z","engine":"kitesurf","page":"coinmarketcap","run":2,"ready":11646,"load":11800,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:33.581Z","engine":"chromium","page":"arstechnica","run":2,"ready":6444,"load":8933,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:34.188Z","engine":"lightpanda","page":"python-docs","run":2,"ready":581,"load":580,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:43.081Z","engine":"chromium","page":"npr","run":2,"ready":4272,"load":8513,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:43.616Z","engine":"lightpanda","page":"react-dev","run":2,"ready":171,"load":507,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:39:58.723Z","engine":"kitesurf","page":"ikea","run":2,"ready":12074,"load":14976,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:01.973Z","engine":"lightpanda","page":"vue","run":2,"ready":138,"load":3237,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:11.424Z","engine":"kitesurf","page":"stackoverflow","run":2,"ready":null,"load":1384,"ok":false,"status":403,"saw":"Just a moment... | 266 chars"}
+{"mode":"real","at":"2026-12-27T13:40:14.202Z","engine":"chromium","page":"github","run":2,"ready":848,"load":2567,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:25.187Z","engine":"kitesurf","page":"wikipedia","run":2,"ready":967,"load":10958,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:27.390Z","engine":"chromium","page":"github-trending","run":2,"ready":1689,"load":1911,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:27.743Z","engine":"lightpanda","page":"svelte","run":2,"ready":140,"load":334,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:34.463Z","engine":"chromium","page":"pypi","run":2,"ready":634,"load":6486,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:34.998Z","engine":"lightpanda","page":"angular","run":2,"ready":114,"load":439,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:36.864Z","engine":"kitesurf","page":"hackernews","run":2,"ready":1487,"load":1854,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:37.737Z","engine":"lightpanda","page":"books-shop","run":2,"ready":862,"load":862,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:37.988Z","engine":"kitesurf","page":"lobsters","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://lobste.rs/","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:40:46.927Z","engine":"chromium","page":"npm","run":2,"ready":null,"load":755,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T13:40:47.212Z","engine":"kitesurf","page":"bbc","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://www.bbc.com/news","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:40:51.760Z","engine":"chromium","page":"crates","run":2,"ready":4328,"load":3774,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:52.488Z","engine":"lightpanda","page":"quotes-js","run":2,"ready":708,"load":707,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:53.373Z","engine":"chromium","page":"mdn","run":2,"ready":672,"load":651,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:40:55.229Z","engine":"lightpanda","page":"hn-search","run":2,"ready":1835,"load":1605,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:07.733Z","engine":"kitesurf","page":"guardian","run":2,"ready":3932,"load":12487,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:09.229Z","engine":"lightpanda","page":"coinmarketcap","run":2,"ready":108,"load":986,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:10.765Z","engine":"kitesurf","page":"arstechnica","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://arstechnica.com/","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:41:11.313Z","engine":"chromium","page":"python-docs","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://docs.python.org/3/library/asyncio.html","saw":"docs.python.org | 122 chars"}
+{"mode":"real","at":"2026-12-27T13:41:19.858Z","engine":"kitesurf","page":"npr","run":2,"ready":null,"load":513,"ok":false,"status":403,"saw":"Access Denied | 193 chars"}
+{"mode":"real","at":"2026-12-27T13:41:21.198Z","engine":"chromium","page":"react-dev","run":2,"ready":532,"load":1137,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:23.585Z","engine":"lightpanda","page":"ikea","run":2,"ready":1582,"load":2349,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:24.480Z","engine":"chromium","page":"vue","run":2,"ready":431,"load":709,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:32.721Z","engine":"lightpanda","page":"stackoverflow","run":2,"ready":null,"load":206,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 4780 chars"}
+{"mode":"real","at":"2026-12-27T13:41:37.135Z","engine":"kitesurf","page":"github","run":2,"ready":2450,"load":4396,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:37.411Z","engine":"lightpanda","page":"wikipedia","run":3,"ready":137,"load":239,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:39.859Z","engine":"kitesurf","page":"github-trending","run":3,"ready":2381,"load":2361,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:41:45.742Z","engine":"chromium","page":"svelte","run":3,"ready":2467,"load":5709,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:06.767Z","engine":"kitesurf","page":"pypi","run":3,"ready":11824,"load":20995,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:09.074Z","engine":"chromium","page":"angular","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://angular.dev/","saw":"angular.dev | 96 chars"}
+{"mode":"real","at":"2026-12-27T13:42:10.858Z","engine":"lightpanda","page":"hackernews","run":3,"ready":1762,"load":1761,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:13.195Z","engine":"chromium","page":"books-shop","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://books.toscrape.com/","saw":"books.toscrape.com | 103 chars"}
+{"mode":"real","at":"2026-12-27T13:42:13.774Z","engine":"lightpanda","page":"lobsters","run":3,"ready":450,"load":559,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:16.871Z","engine":"kitesurf","page":"npm","run":3,"ready":3028,"load":3078,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:18.101Z","engine":"lightpanda","page":"bbc","run":3,"ready":138,"load":1218,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:20.657Z","engine":"kitesurf","page":"crates","run":3,"ready":2542,"load":1310,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:22.969Z","engine":"chromium","page":"quotes-js","run":3,"ready":2056,"load":2110,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:24.745Z","engine":"kitesurf","page":"mdn","run":3,"ready":1755,"load":1752,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:30.728Z","engine":"chromium","page":"hn-search","run":3,"ready":5800,"load":4399,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:30.991Z","engine":"lightpanda","page":"guardian","run":3,"ready":203,"load":242,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:51.209Z","engine":"chromium","page":"coinmarketcap","run":3,"ready":7533,"load":null,"ok":true,"error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T13:42:54.973Z","engine":"lightpanda","page":"arstechnica","run":3,"ready":782,"load":3730,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:55.852Z","engine":"kitesurf","page":"python-docs","run":3,"ready":840,"load":866,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:42:57.905Z","engine":"lightpanda","page":"npr","run":3,"ready":1314,"load":2003,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:00.402Z","engine":"kitesurf","page":"react-dev","run":3,"ready":1579,"load":2424,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:03.503Z","engine":"chromium","page":"ikea","run":3,"ready":1209,"load":2879,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:16.713Z","engine":"kitesurf","page":"vue","run":3,"ready":3248,"load":13186,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:25.514Z","engine":"chromium","page":"stackoverflow","run":3,"ready":null,"load":590,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 1085 chars"}
+{"mode":"real","at":"2026-12-27T13:43:27.482Z","engine":"lightpanda","page":"github","run":3,"ready":1345,"load":1931,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:28.300Z","engine":"chromium","page":"wikipedia","run":3,"ready":544,"load":651,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:28.827Z","engine":"lightpanda","page":"github-trending","run":3,"ready":222,"load":501,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:30.091Z","engine":"kitesurf","page":"svelte","run":3,"ready":1220,"load":1254,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:30.619Z","engine":"lightpanda","page":"pypi","run":3,"ready":282,"load":512,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:36.222Z","engine":"kitesurf","page":"angular","run":3,"ready":2057,"load":5583,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:39.736Z","engine":"chromium","page":"hackernews","run":3,"ready":3008,"load":3324,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:42.316Z","engine":"kitesurf","page":"books-shop","run":3,"ready":2425,"load":2560,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:55.148Z","engine":"chromium","page":"lobsters","run":3,"ready":12273,"load":12664,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:43:59.127Z","engine":"lightpanda","page":"npm","run":3,"ready":3951,"load":3904,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:44:12.199Z","engine":"chromium","page":"bbc","run":3,"ready":3421,"load":12890,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:44:15.099Z","engine":"lightpanda","page":"crates","run":3,"ready":2879,"load":2427,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:44:16.686Z","engine":"kitesurf","page":"quotes-js","run":3,"ready":1511,"load":1575,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:44:24.724Z","engine":"lightpanda","page":"mdn","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_TIMED_OUT at https://developer.mozilla.org/en-US/docs/Web/HTML","saw":" | 44 chars"}
+{"mode":"real","at":"2026-12-27T13:44:25.003Z","engine":"kitesurf","page":"hn-search","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://hn.algolia.com/?q=browser","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:44:28.168Z","engine":"chromium","page":"guardian","run":3,"ready":1294,"load":2943,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:44:28.477Z","engine":"kitesurf","page":"coinmarketcap","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://coinmarketcap.com/","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:44:29.086Z","engine":"chromium","page":"arstechnica","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://arstechnica.com/","saw":"arstechnica.com | 100 chars"}
+{"mode":"real","at":"2026-12-27T13:44:30.307Z","engine":"lightpanda","page":"python-docs","run":3,"ready":1204,"load":1203,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:44:36.640Z","engine":"chromium","page":"npr","run":3,"ready":1521,"load":6078,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:44:41.004Z","engine":"lightpanda","page":"react-dev","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://react.dev/","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:44:55.918Z","engine":"kitesurf","page":"ikea","run":3,"ready":11879,"load":14742,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:45:01.478Z","engine":"lightpanda","page":"vue","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://vuejs.org/","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:45:02.817Z","engine":"kitesurf","page":"stackoverflow","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://stackoverflow.com/questions/2861/options-for-html-scraping","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:45:03.203Z","engine":"chromium","page":"github","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://github.com/torvalds/linux","saw":"github.com | 109 chars"}
+{"mode":"real","at":"2026-12-27T13:45:10.914Z","engine":"kitesurf","page":"wikipedia","run":3,"ready":4064,"load":7690,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:45:12.228Z","engine":"chromium","page":"github-trending","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://github.com/trending","saw":"github.com | 103 chars"}
+{"mode":"real","at":"2026-12-27T13:45:12.279Z","engine":"lightpanda","page":"svelte","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://svelte.dev/","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:45:19.487Z","engine":"chromium","page":"pypi","run":3,"ready":2363,"load":7056,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:45:22.245Z","engine":"lightpanda","page":"angular","run":3,"ready":90,"load":2703,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:45:23.997Z","engine":"kitesurf","page":"hackernews","run":3,"ready":1472,"load":1741,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:45:24.066Z","engine":"lightpanda","page":"books-shop","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://books.toscrape.com/","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:45:25.354Z","engine":"kitesurf","page":"lobsters","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://lobste.rs/","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:45:38.465Z","engine":"chromium","page":"npm","run":3,"ready":null,"load":4930,"ok":false,"status":403,"saw":"Just a moment... | 754 chars"}
+{"mode":"real","at":"2026-12-27T13:45:46.408Z","engine":"kitesurf","page":"bbc","run":3,"ready":6811,"load":7920,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:45:50.943Z","engine":"chromium","page":"crates","run":3,"ready":4328,"load":667,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:45:51.064Z","engine":"lightpanda","page":"quotes-js","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://quotes.toscrape.com/js/","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:45:51.860Z","engine":"chromium","page":"mdn","run":3,"ready":296,"load":622,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:45:59.068Z","engine":"lightpanda","page":"hn-search","run":3,"ready":7184,"load":6278,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:46:14.156Z","engine":"kitesurf","page":"guardian","run":3,"ready":7078,"load":15064,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:46:20.031Z","engine":"lightpanda","page":"coinmarketcap","run":3,"ready":736,"load":5387,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:46:20.289Z","engine":"kitesurf","page":"arstechnica","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_CONNECTION_REFUSED at https://arstechnica.com/","saw":" | 0 chars"}
+{"mode":"real","at":"2026-12-27T13:46:21.099Z","engine":"chromium","page":"python-docs","run":3,"ready":554,"load":635,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:46:29.658Z","engine":"kitesurf","page":"npr","run":3,"ready":null,"load":512,"ok":false,"status":403,"saw":"Access Denied | 193 chars"}
+{"mode":"real","at":"2026-12-27T13:46:31.116Z","engine":"chromium","page":"react-dev","run":3,"ready":697,"load":1217,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:46:34.378Z","engine":"lightpanda","page":"ikea","run":3,"ready":2172,"load":3234,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:46:35.220Z","engine":"chromium","page":"vue","run":3,"ready":537,"load":650,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T13:46:42.414Z","engine":"lightpanda","page":"stackoverflow","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: CouldntConnect at https://stackoverflow.com/questions/2861/options-for-html-scraping","saw":" | 41 chars"}
+{"mode":"real","at":"2026-12-27T13:46:49.432Z","engine":"kitesurf","page":"github","run":3,"ready":6849,"load":6827,"ok":true,"status":200}

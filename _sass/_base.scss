@@ -32,7 +32,7 @@ h1, h2, h3, h4, h5, h6,
 p, blockquote, pre,
 ul, ol, dl, figure,
 %vertical-rhythm {
-    margin-bottom: $spacing-unit / 2;
+    margin-bottom: math.div($spacing-unit, 2);
 }
 
 
@@ -93,7 +93,7 @@ a {
     text-decoration: none;
 
     &:visited {
-        color: darken($brand-color, 15%);
+        color: color.adjust($brand-color, $lightness: -15%);
     }
 
     &:hover {
@@ -110,7 +110,7 @@ a {
 blockquote {
     color: $grey-color;
     border-left: 4px solid $grey-color-light;
-    padding-left: $spacing-unit / 2;
+    padding-left: math.div($spacing-unit, 2);
     font-size: 18px;
     letter-spacing: -1px;
     font-style: italic;
@@ -151,6 +151,63 @@ pre {
 
 
 /**
+ * Tables
+ */
+table {
+    width: 100%;
+    margin-bottom: $spacing-unit;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.45;
+    font-variant-numeric: tabular-nums;
+    border: 1px solid $grey-color-light;
+
+    th, td {
+        padding: 8px 12px;
+        border: 1px solid $grey-color-light;
+        vertical-align: top;
+    }
+
+    thead th {
+        background-color: #f4f5f7;
+        color: $grey-color-dark;
+        font-weight: 600;
+        border-bottom: 2px solid $grey-color;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #fafafa;
+    }
+
+    tbody tr:hover {
+        background-color: #f2f6fc;
+    }
+
+    @include media-query($on-palm) {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+.status-yes {
+    color: #137333;
+    font-weight: 600;
+}
+
+.status-no {
+    color: #c5221f;
+    font-weight: 600;
+}
+
+.status-partial {
+    color: #b06000;
+    font-weight: 600;
+}
+
+
+
+/**
  * Wrapper
  */
 .wrapper {
@@ -165,8 +222,8 @@ pre {
     @include media-query($on-laptop) {
         max-width: -webkit-calc(#{$content-width} - (#{$spacing-unit}));
         max-width:         calc(#{$content-width} - (#{$spacing-unit}));
-        padding-right: $spacing-unit / 2;
-        padding-left: $spacing-unit / 2;
+        padding-right: math.div($spacing-unit, 2);
+        padding-left: math.div($spacing-unit, 2);
     }
 }
 
