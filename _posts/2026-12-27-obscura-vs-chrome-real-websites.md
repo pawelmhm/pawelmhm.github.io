@@ -290,3 +290,4 @@ write the test and run it.
 - Issues about HTTP/2 ([1151](https://github.com/h4ckf0r0day/obscura/issues/1151)) and repeated style and layout ([1876](https://github.com/h4ckf0r0day/obscura/issues/1876), [2081](https://github.com/h4ckf0r0day/obscura/issues/2081), [1403](https://github.com/h4ckf0r0day/obscura/issues/1403), [1400](https://github.com/h4ckf0r0day/obscura/issues/1400))
 - [Issue 1541: no download events](https://github.com/h4ckf0r0day/obscura/issues/1541)
 - ["This AI Browser Is Nearly 10x Faster Than Chrome"](https://www.youtube.com/watch?v=-gWKazFyhuM) (YouTube Short, December 25, 2026)
+- My test scripts and raw results: [_code/obscura-benchmark](https://github.com/pawelmhm/pawelmhm.github.io/tree/master/_code/obscura-benchmark)

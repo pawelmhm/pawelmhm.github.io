@@ -1,0 +1,148 @@
+{"mode":"real","at":"2026-12-27T13:49:30.468Z","engine":"headless-shell","page":"(start)","run":0,"start_ms":128}
+{"mode":"real","at":"2026-12-27T13:49:30.743Z","engine":"headless-shell-h1","page":"(start)","run":0,"start_ms":83}
+{"mode":"real","at":"2026-12-27T13:49:30.885Z","engine":"obscura","page":"(start)","run":0,"start_ms":23}
+{"mode":"real","at":"2026-12-27T13:49:30.983Z","engine":"obscura2","page":"(start)","run":0,"start_ms":15}
+{"mode":"real","at":"2026-12-27T13:49:34.497Z","engine":"headless-shell","page":"wikipedia","run":1,"ready":130,"load":360,"ok":true,"status":200,"protocols":"{\"h2\":21}"}
+{"mode":"real","at":"2026-12-27T13:49:43.759Z","engine":"headless-shell-h1","page":"npr","run":1,"ready":3671,"load":6088,"ok":true,"status":200,"protocols":"{\"http/1.1\":27,\"?\":53}"}
+{"mode":"real","at":"2026-12-27T13:49:47.919Z","engine":"obscura","page":"mdn","run":1,"ready":1126,"load":1043,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:49:51.296Z","engine":"obscura2","page":"svelte","run":1,"ready":355,"load":328,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:49:55.268Z","engine":"headless-shell-h1","page":"github","run":1,"ready":572,"load":871,"ok":true,"status":200,"protocols":"{\"http/1.1\":102}"}
+{"mode":"real","at":"2026-12-27T13:49:58.691Z","engine":"obscura","page":"python-docs","run":1,"ready":371,"load":399,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:50:03.120Z","engine":"obscura2","page":"books-shop","run":1,"ready":1401,"load":1372,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:50:07.120Z","engine":"headless-shell","page":"hackernews","run":1,"ready":629,"load":947,"ok":true,"status":200,"protocols":"{\"h2\":6}"}
+{"mode":"real","at":"2026-12-27T13:50:12.296Z","engine":"obscura","page":"react-dev","run":1,"ready":1308,"load":2110,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:50:19.361Z","engine":"obscura2","page":"coinmarketcap","run":1,"ready":2554,"load":1460,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:50:34.880Z","engine":"headless-shell","page":"bbc","run":1,"ready":459,"load":null,"ok":true,"protocols":"{\"h2\":75,\"?\":7}","error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T13:50:50.530Z","engine":"headless-shell-h1","page":"pypi","run":1,"ready":580,"load":null,"ok":true,"protocols":"{\"http/1.1\":24,\"?\":10}","error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T13:50:54.198Z","engine":"obscura2","page":"wikipedia","run":1,"ready":575,"load":517,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:51:03.216Z","engine":"headless-shell","page":"npr","run":1,"ready":3628,"load":5838,"ok":true,"status":200,"protocols":"{\"h2\":26,\"?\":53,\"h3\":1}"}
+{"mode":"real","at":"2026-12-27T13:51:06.740Z","engine":"headless-shell-h1","page":"mdn","run":1,"ready":142,"load":408,"ok":true,"status":200,"protocols":"{\"http/1.1\":62}"}
+{"mode":"real","at":"2026-12-27T13:51:10.713Z","engine":"obscura","page":"svelte","run":1,"ready":521,"load":948,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:51:14.651Z","engine":"headless-shell","page":"github","run":1,"ready":822,"load":838,"ok":true,"status":200,"protocols":"{\"h2\":86,\"h3\":16}"}
+{"mode":"real","at":"2026-12-27T13:51:18.151Z","engine":"headless-shell-h1","page":"python-docs","run":1,"ready":407,"load":448,"ok":true,"status":200,"protocols":"{\"http/1.1\":18,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:51:23.535Z","engine":"obscura","page":"books-shop","run":1,"ready":1833,"load":2354,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:51:27.592Z","engine":"obscura2","page":"hackernews","run":1,"ready":1036,"load":1006,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:51:31.287Z","engine":"headless-shell-h1","page":"react-dev","run":1,"ready":311,"load":626,"ok":true,"status":200,"protocols":"{\"http/1.1\":52,\"?\":2}"}
+{"mode":"real","at":"2026-12-27T13:51:53.060Z","engine":"obscura","page":"coinmarketcap","run":1,"ready":6106,"load":16585,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:52:02.656Z","engine":"obscura2","page":"bbc","run":1,"ready":6493,"load":5928,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:52:11.813Z","engine":"headless-shell","page":"pypi","run":1,"ready":257,"load":6102,"ok":true,"status":200,"protocols":"{\"h2\":23,\"?\":37,\"h3\":1}"}
+{"mode":"real","at":"2026-12-27T13:52:17.068Z","engine":"obscura","page":"wikipedia","run":1,"ready":337,"load":2212,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:52:47.748Z","engine":"obscura2","page":"npr","run":1,"ready":27497,"load":27224,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:52:51.252Z","engine":"headless-shell","page":"mdn","run":1,"ready":228,"load":429,"ok":true,"status":200,"protocols":"{\"h2\":25,\"h3\":32}"}
+{"mode":"real","at":"2026-12-27T13:52:54.915Z","engine":"headless-shell-h1","page":"svelte","run":1,"ready":324,"load":605,"ok":true,"status":200,"protocols":"{\"http/1.1\":50}"}
+{"mode":"real","at":"2026-12-27T13:52:58.988Z","engine":"obscura2","page":"github","run":1,"ready":1030,"load":1006,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:53:02.241Z","engine":"headless-shell","page":"python-docs","run":1,"ready":189,"load":210,"ok":true,"status":200,"protocols":"{\"h2\":18,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:53:06.741Z","engine":"headless-shell-h1","page":"books-shop","run":1,"ready":545,"load":1448,"ok":true,"status":200,"protocols":"{\"http/1.1\":30,\"?\":2}"}
+{"mode":"real","at":"2026-12-27T13:53:11.288Z","engine":"obscura","page":"hackernews","run":1,"ready":1223,"load":1524,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:53:14.953Z","engine":"headless-shell","page":"react-dev","run":1,"ready":244,"load":611,"ok":true,"status":200,"protocols":"{\"h2\":59,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:53:19.680Z","engine":"headless-shell-h1","page":"coinmarketcap","run":1,"ready":411,"load":1140,"ok":true,"status":200,"protocols":"{\"http/1.1\":1,\"?\":129}"}
+{"mode":"real","at":"2026-12-27T13:53:26.574Z","engine":"obscura","page":"bbc","run":1,"ready":3858,"load":3871,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:53:42.699Z","engine":"obscura2","page":"pypi","run":1,"ready":13104,"load":13081,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:53:46.196Z","engine":"headless-shell-h1","page":"wikipedia","run":1,"ready":148,"load":400,"ok":true,"status":200,"protocols":"{\"http/1.1\":21}"}
+{"mode":"real","at":"2026-12-27T13:54:00.654Z","engine":"obscura","page":"npr","run":1,"ready":7587,"load":9933,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:54:04.374Z","engine":"obscura2","page":"mdn","run":1,"ready":699,"load":680,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:54:07.853Z","engine":"headless-shell","page":"svelte","run":1,"ready":349,"load":423,"ok":true,"status":200,"protocols":"{\"h2\":47}"}
+{"mode":"real","at":"2026-12-27T13:54:12.975Z","engine":"obscura","page":"github","run":1,"ready":2061,"load":1537,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:54:18.376Z","engine":"obscura2","page":"python-docs","run":1,"ready":2381,"load":2356,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:54:22.418Z","engine":"headless-shell","page":"books-shop","run":1,"ready":547,"load":983,"ok":true,"status":200,"protocols":"{\"h2\":30,\"?\":2}"}
+{"mode":"real","at":"2026-12-27T13:54:25.567Z","engine":"headless-shell-h1","page":"hackernews","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://news.ycombinator.com/","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:54:29.704Z","engine":"obscura2","page":"react-dev","run":1,"ready":1069,"load":1020,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:54:46.296Z","engine":"headless-shell","page":"coinmarketcap","run":1,"ready":1545,"load":null,"ok":true,"protocols":"{\"h2\":3,\"?\":248}","error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T13:54:50.168Z","engine":"headless-shell-h1","page":"bbc","run":1,"ready":514,"load":816,"ok":true,"status":200,"protocols":"{\"http/1.1\":85,\"?\":2}"}
+{"mode":"real","at":"2026-12-27T13:54:56.818Z","engine":"obscura","page":"pypi","run":1,"ready":2125,"load":3616,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:55:05.031Z","engine":"headless-shell","page":"wikipedia","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://en.wikipedia.org/wiki/Web_scraping","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:55:13.120Z","engine":"headless-shell-h1","page":"npr","run":2,"ready":2626,"load":4960,"ok":true,"status":200,"protocols":"{\"http/1.1\":26,\"?\":53}"}
+{"mode":"real","at":"2026-12-27T13:55:17.498Z","engine":"obscura","page":"mdn","run":2,"ready":1344,"load":1255,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:55:21.041Z","engine":"obscura2","page":"svelte","run":2,"ready":525,"load":496,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:55:24.972Z","engine":"headless-shell-h1","page":"github","run":2,"ready":525,"load":823,"ok":true,"status":200,"protocols":"{\"http/1.1\":102}"}
+{"mode":"real","at":"2026-12-27T13:55:28.313Z","engine":"obscura","page":"python-docs","run":2,"ready":319,"load":314,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:55:32.867Z","engine":"obscura2","page":"books-shop","run":2,"ready":1530,"load":1501,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:55:36.923Z","engine":"headless-shell","page":"hackernews","run":2,"ready":695,"load":1013,"ok":true,"status":200,"protocols":"{\"h2\":6}"}
+{"mode":"real","at":"2026-12-27T13:55:42.090Z","engine":"obscura","page":"react-dev","run":2,"ready":1397,"load":2103,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:55:46.334Z","engine":"obscura2","page":"coinmarketcap","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://coinmarketcap.com/: error sending reque","saw":" | 0 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:55:55.463Z","engine":"headless-shell","page":"bbc","run":2,"ready":467,"load":5918,"ok":true,"status":200,"protocols":"{\"h2\":83,\"?\":5}"}
+{"mode":"real","at":"2026-12-27T13:56:06.495Z","engine":"headless-shell-h1","page":"pypi","run":2,"ready":348,"load":7988,"ok":true,"status":200,"protocols":"{\"http/1.1\":22,\"?\":36}"}
+{"mode":"real","at":"2026-12-27T13:56:10.587Z","engine":"obscura2","page":"wikipedia","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://en.wikipedia.org/wiki/Web_scraping: err","saw":" | 0 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:56:19.705Z","engine":"headless-shell","page":"npr","run":2,"ready":3658,"load":5930,"ok":true,"status":200,"protocols":"{\"h2\":25,\"?\":53,\"h3\":1}"}
+{"mode":"real","at":"2026-12-27T13:56:23.214Z","engine":"headless-shell-h1","page":"mdn","run":2,"ready":151,"load":404,"ok":true,"status":200,"protocols":"{\"http/1.1\":62}"}
+{"mode":"real","at":"2026-12-27T13:56:27.416Z","engine":"obscura","page":"svelte","run":2,"ready":689,"load":1182,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:56:31.326Z","engine":"headless-shell","page":"github","run":2,"ready":569,"load":846,"ok":true,"status":200,"protocols":"{\"h2\":86,\"h3\":16}"}
+{"mode":"real","at":"2026-12-27T13:56:34.624Z","engine":"headless-shell-h1","page":"python-docs","run":2,"ready":216,"load":255,"ok":true,"status":200,"protocols":"{\"http/1.1\":18,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:56:39.783Z","engine":"obscura","page":"books-shop","run":2,"ready":1614,"load":2127,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:56:43.901Z","engine":"obscura2","page":"hackernews","run":2,"ready":1097,"load":1068,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:56:47.638Z","engine":"headless-shell-h1","page":"react-dev","run":2,"ready":240,"load":669,"ok":true,"status":200,"protocols":"{\"http/1.1\":57,\"?\":2}"}
+{"mode":"real","at":"2026-12-27T13:57:08.059Z","engine":"obscura","page":"coinmarketcap","run":2,"ready":5966,"load":14190,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:57:11.224Z","engine":"obscura2","page":"bbc","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://www.bbc.com/news: error sending request","saw":" | 0 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:57:14.332Z","engine":"headless-shell","page":"pypi","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://pypi.org/project/requests/","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:57:23.049Z","engine":"obscura","page":"wikipedia","run":2,"ready":1400,"load":5681,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:57:36.622Z","engine":"obscura2","page":"npr","run":2,"ready":10530,"load":10506,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:57:40.132Z","engine":"headless-shell","page":"mdn","run":2,"ready":219,"load":393,"ok":true,"status":200,"protocols":"{\"h2\":25,\"h3\":37}"}
+{"mode":"real","at":"2026-12-27T13:57:43.796Z","engine":"headless-shell-h1","page":"svelte","run":2,"ready":318,"load":611,"ok":true,"status":200,"protocols":"{\"http/1.1\":51}"}
+{"mode":"real","at":"2026-12-27T13:57:47.818Z","engine":"obscura2","page":"github","run":2,"ready":990,"load":971,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:57:51.040Z","engine":"headless-shell","page":"python-docs","run":2,"ready":159,"load":175,"ok":true,"status":200,"protocols":"{\"h2\":18,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:57:55.415Z","engine":"headless-shell-h1","page":"books-shop","run":2,"ready":550,"load":1318,"ok":true,"status":200,"protocols":"{\"http/1.1\":19,\"?\":12}"}
+{"mode":"real","at":"2026-12-27T13:57:58.595Z","engine":"obscura","page":"hackernews","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://news.ycombinator.com/: error sending re","saw":" | 0 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:58:02.758Z","engine":"headless-shell","page":"react-dev","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://react.dev/","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:58:06.014Z","engine":"headless-shell-h1","page":"coinmarketcap","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://coinmarketcap.com/","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:58:15.446Z","engine":"obscura","page":"bbc","run":2,"ready":6402,"load":6405,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:58:18.477Z","engine":"obscura2","page":"pypi","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://pypi.org/project/requests/: error sendi","saw":" | 0 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:58:21.582Z","engine":"headless-shell-h1","page":"wikipedia","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://en.wikipedia.org/wiki/Web_scraping","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:58:39.071Z","engine":"obscura","page":"npr","run":2,"ready":7152,"load":14422,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:58:42.789Z","engine":"obscura2","page":"mdn","run":2,"ready":695,"load":675,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:58:46.465Z","engine":"headless-shell","page":"svelte","run":2,"ready":402,"load":625,"ok":true,"status":200,"protocols":"{\"h2\":51}"}
+{"mode":"real","at":"2026-12-27T13:58:51.607Z","engine":"obscura","page":"github","run":2,"ready":2071,"load":1591,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:58:54.959Z","engine":"obscura2","page":"python-docs","run":2,"ready":332,"load":307,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:58:58.999Z","engine":"headless-shell","page":"books-shop","run":2,"ready":543,"load":998,"ok":true,"status":200,"protocols":"{\"h2\":30,\"?\":2}"}
+{"mode":"real","at":"2026-12-27T13:59:03.459Z","engine":"headless-shell-h1","page":"hackernews","run":2,"ready":883,"load":1407,"ok":true,"status":200,"protocols":"{\"http/1.1\":6}"}
+{"mode":"real","at":"2026-12-27T13:59:07.438Z","engine":"obscura2","page":"react-dev","run":2,"ready":949,"load":901,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:59:12.181Z","engine":"headless-shell","page":"coinmarketcap","run":2,"ready":405,"load":1179,"ok":true,"status":200,"protocols":"{\"h2\":1,\"?\":132}"}
+{"mode":"real","at":"2026-12-27T13:59:18.407Z","engine":"headless-shell-h1","page":"bbc","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://www.bbc.com/news","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:59:26.283Z","engine":"obscura","page":"pypi","run":2,"ready":2995,"load":4837,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:59:49.142Z","engine":"headless-shell","page":"wikipedia","run":3,"ready":19724,"load":19780,"ok":true,"status":200,"protocols":"{\"h2\":21}"}
+{"mode":"real","at":"2026-12-27T13:59:56.448Z","engine":"headless-shell-h1","page":"npr","run":3,"ready":1658,"load":4017,"ok":true,"status":200,"protocols":"{\"http/1.1\":27,\"?\":56}"}
+{"mode":"real","at":"2026-12-27T14:00:00.488Z","engine":"obscura","page":"mdn","run":3,"ready":1009,"load":914,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:00:03.860Z","engine":"obscura2","page":"svelte","run":3,"ready":352,"load":324,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:00:07.806Z","engine":"headless-shell-h1","page":"github","run":3,"ready":684,"load":821,"ok":true,"status":200,"protocols":"{\"http/1.1\":102}"}
+{"mode":"real","at":"2026-12-27T14:00:11.223Z","engine":"obscura","page":"python-docs","run":3,"ready":394,"load":386,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:00:15.667Z","engine":"obscura2","page":"books-shop","run":3,"ready":1420,"load":1391,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:00:19.726Z","engine":"headless-shell","page":"hackernews","run":3,"ready":663,"load":1015,"ok":true,"status":200,"protocols":"{\"h2\":6}"}
+{"mode":"real","at":"2026-12-27T14:00:24.708Z","engine":"obscura","page":"react-dev","run":3,"ready":1355,"load":1917,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:00:57.747Z","engine":"obscura2","page":"coinmarketcap","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: Timeout 30000ms exceeded.","saw":"Cryptocurrency Prices, Charts And Market Capitalizations | CoinMarketCap | 431895 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:01:01.254Z","engine":"headless-shell","page":"bbc","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://www.bbc.com/news","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:01:05.233Z","engine":"headless-shell-h1","page":"pypi","run":3,"ready":358,"load":916,"ok":true,"status":200,"protocols":"{\"http/1.1\":24,\"?\":37}"}
+{"mode":"real","at":"2026-12-27T14:01:08.812Z","engine":"obscura2","page":"wikipedia","run":3,"ready":491,"load":432,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:01:17.079Z","engine":"headless-shell","page":"npr","run":3,"ready":2560,"load":5105,"ok":true,"status":200,"protocols":"{\"h2\":24,\"?\":57,\"h3\":1}"}
+{"mode":"real","at":"2026-12-27T14:01:20.575Z","engine":"headless-shell-h1","page":"mdn","run":3,"ready":184,"load":419,"ok":true,"status":200,"protocols":"{\"http/1.1\":50}"}
+{"mode":"real","at":"2026-12-27T14:01:24.474Z","engine":"obscura","page":"svelte","run":3,"ready":458,"load":861,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:01:28.313Z","engine":"headless-shell","page":"github","run":3,"ready":641,"load":768,"ok":true,"status":200,"protocols":"{\"h2\":86,\"h3\":16}"}
+{"mode":"real","at":"2026-12-27T14:01:31.623Z","engine":"headless-shell-h1","page":"python-docs","run":3,"ready":224,"load":265,"ok":true,"status":200,"protocols":"{\"http/1.1\":18,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:01:37.091Z","engine":"obscura","page":"books-shop","run":3,"ready":2071,"load":2441,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:01:41.135Z","engine":"obscura2","page":"hackernews","run":3,"ready":1024,"load":995,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:01:45.159Z","engine":"headless-shell-h1","page":"react-dev","run":3,"ready":259,"load":957,"ok":true,"status":200,"protocols":"{\"http/1.1\":59,\"?\":2}"}
+{"mode":"real","at":"2026-12-27T14:02:07.082Z","engine":"obscura","page":"coinmarketcap","run":3,"ready":5577,"load":null,"ok":true,"protocols":"{}","error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T14:02:11.747Z","engine":"obscura2","page":"bbc","run":3,"ready":1466,"load":941,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:02:15.111Z","engine":"headless-shell","page":"pypi","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://pypi.org/project/requests/","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:02:30.399Z","engine":"obscura","page":"wikipedia","run":3,"ready":395,"load":12251,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:02:55.461Z","engine":"obscura2","page":"npr","run":3,"ready":21986,"load":21942,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:02:58.589Z","engine":"headless-shell","page":"mdn","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://developer.mozilla.org/en-US/docs/Web/HTML","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:03:01.730Z","engine":"headless-shell-h1","page":"svelte","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://svelte.dev/","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:03:04.800Z","engine":"obscura2","page":"github","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://github.com/torvalds/linux: error sendin","saw":" | 0 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:03:07.925Z","engine":"headless-shell","page":"python-docs","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://docs.python.org/3/library/asyncio.html","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:03:12.703Z","engine":"headless-shell-h1","page":"books-shop","run":3,"ready":549,"load":1720,"ok":true,"status":200,"protocols":"{\"http/1.1\":9,\"?\":22}"}
+{"mode":"real","at":"2026-12-27T14:03:15.784Z","engine":"obscura","page":"hackernews","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://news.ycombinator.com/: error sending re","saw":" | 0 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:03:19.478Z","engine":"headless-shell","page":"react-dev","run":3,"ready":387,"load":640,"ok":true,"status":200,"protocols":"{\"h2\":59,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:03:24.043Z","engine":"headless-shell-h1","page":"coinmarketcap","run":3,"ready":534,"load":1047,"ok":true,"status":200,"protocols":"{\"http/1.1\":1,\"?\":129}"}
+{"mode":"real","at":"2026-12-27T14:03:28.323Z","engine":"obscura","page":"bbc","run":3,"ready":1208,"load":1253,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:03:35.093Z","engine":"obscura2","page":"pypi","run":3,"ready":3748,"load":3719,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:03:38.179Z","engine":"headless-shell-h1","page":"wikipedia","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://en.wikipedia.org/wiki/Web_scraping","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:04:02.103Z","engine":"obscura","page":"npr","run":3,"ready":8852,"load":null,"ok":true,"protocols":"{}","error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T14:04:05.975Z","engine":"obscura2","page":"mdn","run":3,"ready":848,"load":821,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:04:09.462Z","engine":"headless-shell","page":"svelte","run":3,"ready":347,"load":432,"ok":true,"status":200,"protocols":"{\"h2\":47}"}
+{"mode":"real","at":"2026-12-27T14:04:14.645Z","engine":"obscura","page":"github","run":3,"ready":2110,"load":1626,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:04:18.192Z","engine":"obscura2","page":"python-docs","run":3,"ready":526,"load":502,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:04:22.237Z","engine":"headless-shell","page":"books-shop","run":3,"ready":552,"load":1004,"ok":true,"status":200,"protocols":"{\"h2\":30,\"?\":2}"}
+{"mode":"real","at":"2026-12-27T14:04:26.429Z","engine":"headless-shell-h1","page":"hackernews","run":3,"ready":610,"load":1137,"ok":true,"status":200,"protocols":"{\"http/1.1\":6}"}
+{"mode":"real","at":"2026-12-27T14:04:29.961Z","engine":"obscura2","page":"react-dev","run":3,"ready":508,"load":480,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T14:04:34.696Z","engine":"headless-shell","page":"coinmarketcap","run":3,"ready":456,"load":1207,"ok":true,"status":200,"protocols":"{\"h2\":1,\"?\":129}"}
+{"mode":"real","at":"2026-12-27T14:04:37.895Z","engine":"headless-shell-h1","page":"bbc","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://www.bbc.com/news","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T14:04:40.937Z","engine":"obscura","page":"pypi","run":3,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://pypi.org/project/requests/: error sendi","saw":" | 0 chars","protocols":"{}"}

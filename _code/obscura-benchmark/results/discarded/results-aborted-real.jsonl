@@ -1,0 +1,95 @@
+{"mode":"real","at":"2026-12-27T10:38:09.350Z","engine":"obscura","page":"(start)","run":0,"start_ms":80}
+{"mode":"real","at":"2026-12-27T10:38:09.967Z","engine":"chrome","page":"(start)","run":0,"start_ms":496}
+{"mode":"real","at":"2026-12-27T10:38:10.215Z","engine":"headless-shell","page":"(start)","run":0,"start_ms":65}
+{"mode":"real","at":"2026-12-27T10:38:11.319Z","engine":"obscura","page":"wikipedia","run":1,"ready":300,"load":1028,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:11.680Z","engine":"chrome","page":"wikipedia","run":1,"ready":126,"load":282,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:12.014Z","engine":"headless-shell","page":"wikipedia","run":1,"ready":129,"load":275,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:20.938Z","engine":"chrome","page":"hackernews","run":1,"ready":null,"load":831,"ok":false,"status":503,"saw":"Hacker News | 85 chars"}
+{"mode":"real","at":"2026-12-27T10:38:21.888Z","engine":"headless-shell","page":"hackernews","run":1,"ready":580,"load":898,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:23.146Z","engine":"obscura","page":"hackernews","run":1,"ready":930,"load":1246,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:24.048Z","engine":"headless-shell","page":"lobsters","run":1,"ready":461,"load":854,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:25.552Z","engine":"obscura","page":"lobsters","run":1,"ready":1142,"load":1491,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:26.577Z","engine":"chrome","page":"lobsters","run":1,"ready":499,"load":905,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:27.560Z","engine":"obscura","page":"bbc","run":1,"ready":971,"load":968,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:28.370Z","engine":"chrome","page":"bbc","run":1,"ready":118,"load":729,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:28.857Z","engine":"headless-shell","page":"bbc","run":1,"ready":112,"load":433,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:29.370Z","engine":"chrome","page":"guardian","run":1,"ready":148,"load":429,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:29.773Z","engine":"headless-shell","page":"guardian","run":1,"ready":120,"load":353,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:31.141Z","engine":"obscura","page":"guardian","run":1,"ready":423,"load":1306,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:33.037Z","engine":"headless-shell","page":"arstechnica","run":1,"ready":803,"load":1861,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:35.681Z","engine":"obscura","page":"arstechnica","run":1,"ready":2371,"load":2617,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:36.829Z","engine":"chrome","page":"arstechnica","run":1,"ready":674,"load":1075,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:38:52.234Z","engine":"obscura","page":"npr","run":1,"ready":null,"load":4512,"ok":false,"status":200,"saw":"NPR - Breaking News, Analysis, Music, Arts & Podcasts : NPR | 15119 chars"}
+{"mode":"real","at":"2026-12-27T10:39:03.597Z","engine":"chrome","page":"npr","run":1,"ready":null,"load":3223,"ok":false,"status":200,"saw":"NPR - Breaking News, Analysis, Music, Arts & Podcasts : NPR | 14990 chars"}
+{"mode":"real","at":"2026-12-27T10:39:15.853Z","engine":"headless-shell","page":"npr","run":1,"ready":null,"load":4168,"ok":false,"status":200,"saw":"NPR - Breaking News, Analysis, Music, Arts & Podcasts : NPR | 14990 chars"}
+{"mode":"real","at":"2026-12-27T10:39:16.436Z","engine":"chrome","page":"github","run":1,"ready":375,"load":422,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:16.856Z","engine":"headless-shell","page":"github","run":1,"ready":285,"load":361,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:18.066Z","engine":"obscura","page":"github","run":1,"ready":1196,"load":1022,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:19.382Z","engine":"headless-shell","page":"github-trending","run":1,"ready":1234,"load":1284,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:20.244Z","engine":"obscura","page":"github-trending","run":1,"ready":681,"load":844,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:20.696Z","engine":"chrome","page":"github-trending","run":1,"ready":305,"load":359,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:22.357Z","engine":"obscura","page":"pypi","run":1,"ready":928,"load":1647,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:23.089Z","engine":"chrome","page":"pypi","run":1,"ready":159,"load":645,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:23.473Z","engine":"headless-shell","page":"pypi","run":1,"ready":161,"load":322,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:31.930Z","engine":"chrome","page":"npm","run":1,"ready":null,"load":336,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T10:39:40.363Z","engine":"headless-shell","page":"npm","run":1,"ready":null,"load":343,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T10:39:48.570Z","engine":"obscura","page":"npm","run":1,"ready":null,"load":172,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T10:39:49.611Z","engine":"headless-shell","page":"crates","run":1,"ready":984,"load":564,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:50.481Z","engine":"obscura","page":"crates","run":1,"ready":852,"load":545,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:51.342Z","engine":"chrome","page":"crates","run":1,"ready":773,"load":531,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:52.119Z","engine":"obscura","page":"mdn","run":1,"ready":764,"load":711,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:52.383Z","engine":"chrome","page":"mdn","run":1,"ready":123,"load":183,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:52.646Z","engine":"headless-shell","page":"mdn","run":1,"ready":139,"load":210,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:52.976Z","engine":"chrome","page":"python-docs","run":1,"ready":198,"load":241,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:53.163Z","engine":"headless-shell","page":"python-docs","run":1,"ready":147,"load":148,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:53.451Z","engine":"obscura","page":"python-docs","run":1,"ready":281,"load":262,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:53.859Z","engine":"headless-shell","page":"react-dev","run":1,"ready":237,"load":374,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:54.782Z","engine":"obscura","page":"react-dev","run":1,"ready":714,"load":909,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:55.251Z","engine":"chrome","page":"react-dev","run":1,"ready":275,"load":382,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:56.156Z","engine":"obscura","page":"vue","run":1,"ready":689,"load":892,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:56.802Z","engine":"chrome","page":"vue","run":1,"ready":290,"load":544,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:57.363Z","engine":"headless-shell","page":"vue","run":1,"ready":280,"load":517,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:57.844Z","engine":"chrome","page":"svelte","run":1,"ready":263,"load":393,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:58.232Z","engine":"headless-shell","page":"svelte","run":1,"ready":232,"load":349,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:59.366Z","engine":"obscura","page":"svelte","run":1,"ready":331,"load":1125,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:39:59.874Z","engine":"headless-shell","page":"angular","run":1,"ready":366,"load":467,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:00.433Z","engine":"obscura","page":"angular","run":1,"ready":414,"load":542,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:00.933Z","engine":"chrome","page":"angular","run":1,"ready":289,"load":403,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:02.713Z","engine":"obscura","page":"books-shop","run":1,"ready":1362,"load":1761,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:03.805Z","engine":"chrome","page":"books-shop","run":1,"ready":555,"load":984,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:04.832Z","engine":"headless-shell","page":"books-shop","run":1,"ready":542,"load":968,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:05.821Z","engine":"chrome","page":"quotes-js","run":1,"ready":862,"load":861,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:06.842Z","engine":"headless-shell","page":"quotes-js","run":1,"ready":944,"load":981,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:08.145Z","engine":"obscura","page":"quotes-js","run":1,"ready":1210,"load":1293,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:10.694Z","engine":"headless-shell","page":"hn-search","run":1,"ready":2472,"load":2380,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:13.153Z","engine":"obscura","page":"hn-search","run":1,"ready":1482,"load":2448,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:15.824Z","engine":"chrome","page":"hn-search","run":1,"ready":1826,"load":2532,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:20.594Z","engine":"obscura","page":"coinmarketcap","run":1,"ready":4281,"load":2837,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:21.534Z","engine":"chrome","page":"coinmarketcap","run":1,"ready":178,"load":607,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:22.120Z","engine":"headless-shell","page":"coinmarketcap","run":1,"ready":154,"load":527,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:23.869Z","engine":"chrome","page":"ikea","run":1,"ready":455,"load":1667,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:25.516Z","engine":"headless-shell","page":"ikea","run":1,"ready":355,"load":1610,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:28.614Z","engine":"obscura","page":"ikea","run":1,"ready":3089,"load":3063,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:37.015Z","engine":"headless-shell","page":"stackoverflow","run":1,"ready":null,"load":336,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 3160 chars"}
+{"mode":"real","at":"2026-12-27T10:40:45.275Z","engine":"obscura","page":"stackoverflow","run":1,"ready":null,"load":210,"ok":false,"status":403,"saw":"Just a moment... | 265 chars"}
+{"mode":"real","at":"2026-12-27T10:40:53.696Z","engine":"chrome","page":"stackoverflow","run":1,"ready":null,"load":286,"ok":false,"status":403,"saw":"Just a moment... | 265 chars"}
+{"mode":"real","at":"2026-12-27T10:40:54.788Z","engine":"obscura","page":"wikipedia","run":2,"ready":310,"load":1073,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:55.335Z","engine":"chrome","page":"wikipedia","run":2,"ready":240,"load":466,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:40:55.611Z","engine":"headless-shell","page":"wikipedia","run":2,"ready":112,"load":223,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:04.721Z","engine":"chrome","page":"hackernews","run":2,"ready":null,"load":1013,"ok":false,"status":503,"saw":"Hacker News | 85 chars"}
+{"mode":"real","at":"2026-12-27T10:41:05.756Z","engine":"headless-shell","page":"hackernews","run":2,"ready":619,"load":963,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:07.093Z","engine":"obscura","page":"hackernews","run":2,"ready":990,"load":1320,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:08.052Z","engine":"headless-shell","page":"lobsters","run":2,"ready":477,"load":899,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:09.567Z","engine":"obscura","page":"lobsters","run":2,"ready":1153,"load":1502,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:10.566Z","engine":"chrome","page":"lobsters","run":2,"ready":485,"load":885,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:11.771Z","engine":"obscura","page":"bbc","run":2,"ready":1189,"load":1194,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:12.395Z","engine":"chrome","page":"bbc","run":2,"ready":153,"load":546,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:12.864Z","engine":"headless-shell","page":"bbc","run":2,"ready":115,"load":414,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:13.437Z","engine":"chrome","page":"guardian","run":2,"ready":202,"load":498,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:13.833Z","engine":"headless-shell","page":"guardian","run":2,"ready":119,"load":356,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:15.780Z","engine":"obscura","page":"guardian","run":2,"ready":414,"load":1895,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:17.036Z","engine":"headless-shell","page":"arstechnica","run":2,"ready":624,"load":1218,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:19.452Z","engine":"obscura","page":"arstechnica","run":2,"ready":2143,"load":2390,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:21.039Z","engine":"chrome","page":"arstechnica","run":2,"ready":596,"load":1500,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:41:35.114Z","engine":"obscura","page":"npr","run":2,"ready":null,"load":4699,"ok":false,"status":200,"saw":"NPR - Breaking News, Analysis, Music, Arts & Podcasts : NPR | 15108 chars"}
+{"mode":"real","at":"2026-12-27T10:41:39.483Z","engine":"chrome","page":"npr","run":2,"ready":null,"load":null,"ok":false,"error":"page.goto: Target page, context or browser has been closed","saw":"evaluate failed"}

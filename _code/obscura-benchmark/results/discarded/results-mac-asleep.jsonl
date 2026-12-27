@@ -1,0 +1,56 @@
+{"mode":"real","at":"2026-12-27T10:57:15.901Z","engine":"obscura","page":"(start)","run":0,"start_ms":21}
+{"mode":"real","at":"2026-12-27T10:57:15.969Z","engine":"chrome","page":"(start)","run":0,"start_ms":3}
+{"mode":"real","at":"2026-12-27T10:57:16.219Z","engine":"headless-shell","page":"(start)","run":0,"start_ms":14}
+{"mode":"real","at":"2026-12-27T10:57:17.695Z","engine":"obscura","page":"wikipedia","run":1,"ready":402,"load":1184,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:57:19.214Z","engine":"chrome","page":"github-trending","run":1,"ready":1343,"load":1410,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:57:19.819Z","engine":"headless-shell","page":"svelte","run":1,"ready":300,"load":565,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:57:20.622Z","engine":"chrome","page":"pypi","run":1,"ready":194,"load":700,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:57:21.339Z","engine":"headless-shell","page":"angular","run":1,"ready":428,"load":653,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:57:22.777Z","engine":"obscura","page":"hackernews","run":1,"ready":1095,"load":1428,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:57:24.029Z","engine":"headless-shell","page":"books-shop","run":1,"ready":760,"load":1194,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:57:25.571Z","engine":"obscura","page":"lobsters","run":1,"ready":1195,"load":1531,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T10:57:34.122Z","engine":"chrome","page":"npm","run":1,"ready":null,"load":402,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T11:13:58.792Z","engine":"obscura","page":"bbc","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: Timeout 30000ms exceeded."}
+{"mode":"real","at":"2026-12-27T11:13:59.499Z","engine":"chrome","page":"crates","run":1,"ready":559,"load":277,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:14:00.667Z","engine":"headless-shell","page":"quotes-js","run":1,"ready":1079,"load":1112,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:14:00.972Z","engine":"chrome","page":"mdn","run":1,"ready":179,"load":229,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:14:02.012Z","engine":"headless-shell","page":"hn-search","run":1,"ready":1000,"load":908,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:14:10.099Z","engine":"obscura","page":"guardian","run":1,"ready":456,"load":1869,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:14:11.110Z","engine":"headless-shell","page":"coinmarketcap","run":1,"ready":576,"load":950,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:14:14.366Z","engine":"obscura","page":"arstechnica","run":1,"ready":1678,"load":3136,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:30.769Z","engine":"chrome","page":"python-docs","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: Timeout 30000ms exceeded."}
+{"mode":"real","at":"2026-12-27T11:19:36.229Z","engine":"obscura","page":"npr","run":1,"ready":5303,"load":5361,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:36.787Z","engine":"chrome","page":"react-dev","run":1,"ready":305,"load":442,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:38.811Z","engine":"headless-shell","page":"ikea","run":1,"ready":607,"load":1966,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:39.583Z","engine":"chrome","page":"vue","run":1,"ready":316,"load":688,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:48.020Z","engine":"headless-shell","page":"stackoverflow","run":1,"ready":null,"load":373,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 3160 chars"}
+{"mode":"real","at":"2026-12-27T11:19:52.469Z","engine":"obscura","page":"github","run":1,"ready":4430,"load":4260,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:52.781Z","engine":"headless-shell","page":"wikipedia","run":1,"ready":119,"load":267,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:54.719Z","engine":"obscura","page":"github-trending","run":1,"ready":1736,"load":1919,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:55.231Z","engine":"chrome","page":"svelte","run":1,"ready":286,"load":416,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:56.863Z","engine":"obscura","page":"pypi","run":1,"ready":871,"load":1619,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:57.489Z","engine":"chrome","page":"angular","run":1,"ready":334,"load":543,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:58.559Z","engine":"headless-shell","page":"hackernews","run":1,"ready":665,"load":1020,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:19:59.673Z","engine":"chrome","page":"books-shop","run":1,"ready":628,"load":1022,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:20:00.678Z","engine":"headless-shell","page":"lobsters","run":1,"ready":518,"load":967,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:20:09.088Z","engine":"obscura","page":"npm","run":1,"ready":null,"load":345,"ok":false,"status":403,"saw":"Just a moment... | 261 chars"}
+{"mode":"real","at":"2026-12-27T11:20:09.867Z","engine":"headless-shell","page":"bbc","run":1,"ready":567,"load":724,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:20:11.124Z","engine":"obscura","page":"crates","run":1,"ready":1237,"load":634,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:20:12.121Z","engine":"chrome","page":"quotes-js","run":1,"ready":885,"load":907,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:20:12.901Z","engine":"obscura","page":"mdn","run":1,"ready":766,"load":709,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:16.386Z","engine":"chrome","page":"hn-search","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: Timeout 30000ms exceeded.","saw":"Hacker News Search powered by Algolia | 0 chars"}
+{"mode":"real","at":"2026-12-27T11:35:17.407Z","engine":"headless-shell","page":"guardian","run":1,"ready":657,"load":903,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:18.193Z","engine":"chrome","page":"coinmarketcap","run":1,"ready":285,"load":608,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:19.410Z","engine":"headless-shell","page":"arstechnica","run":1,"ready":753,"load":1180,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:19.797Z","engine":"obscura","page":"python-docs","run":1,"ready":346,"load":379,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:24.096Z","engine":"headless-shell","page":"npr","run":1,"ready":3290,"load":4255,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:25.203Z","engine":"obscura","page":"react-dev","run":1,"ready":841,"load":1092,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:27.306Z","engine":"chrome","page":"ikea","run":1,"ready":377,"load":1972,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:28.344Z","engine":"obscura","page":"vue","run":1,"ready":793,"load":1028,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:36.849Z","engine":"chrome","page":"stackoverflow","run":1,"ready":null,"load":406,"ok":false,"status":403,"saw":"Page not found - Stack Overflow | 3160 chars"}
+{"mode":"real","at":"2026-12-27T11:35:39.966Z","engine":"headless-shell","page":"github","run":1,"ready":2437,"load":3057,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:40.373Z","engine":"chrome","page":"wikipedia","run":1,"ready":180,"load":334,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:41.605Z","engine":"headless-shell","page":"github-trending","run":1,"ready":1178,"load":1196,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:42.390Z","engine":"obscura","page":"svelte","run":1,"ready":352,"load":752,"ok":true,"status":200}
+{"mode":"real","at":"2026-12-27T11:35:50.724Z","engine":"headless-shell","page":"pypi","run":1,"ready":null,"load":270,"ok":false,"status":200,"saw":"Client Challenge | 83 chars"}
+{"mode":"real","at":"2026-12-27T11:35:51.439Z","engine":"obscura","page":"angular","run":1,"ready":557,"load":689,"ok":true,"status":200}

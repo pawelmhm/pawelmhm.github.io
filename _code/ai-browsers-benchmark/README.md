@@ -1,6 +1,6 @@
 # Lightpanda vs Cloudflare Kitesurf vs Chromium benchmark kit
 
-Scripts and raw JSONL results behind the blog post ["Lightpanda, Cloudflare Kitesurf, and Chromium on real websites"](https://pawelmiech.com/2026/12/27/lightpanda-vs-kitesurf-vs-chrome/).
+Scripts and raw JSONL results behind the blog post ["Lightpanda, Cloudflare Kitesurf, and Chromium on real websites"](https://pawelmiech.com/ai/browser/web-scraping/benchmark/2026/12/27/lightpanda-vs-kitesurf-vs-chrome.html).
 
 ## Files
 

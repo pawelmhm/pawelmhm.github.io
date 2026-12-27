@@ -1,0 +1,20 @@
+<!doctype html><title>running</title>
+<style>.row{display:flex;padding:4px}.c{width:200px}</style>
+<div id=top>top</div><div id=app></div>
+<script>
+const q = new URLSearchParams(location.search), rows = +q.get('rows') || 1000, top_ = document.getElementById('top');
+document.getElementById('app').innerHTML = Array.from({length: rows}, (_, i) => `<div class=row><div class=c>Item ${i}</div><div class=c>some words ${i}</div></div>`).join('');
+const sheet = document.styleSheets[0], change = {
+  title: k => top_.title = 't' + k,
+  text: k => top_.firstChild.data = 'top ' + k,
+  insertRule: k => sheet.insertRule(`.unused${k}{color:red}`, sheet.cssRules.length),
+};
+const out = [];
+for (const [name, f] of Object.entries(change)) {
+  top_.offsetHeight;
+  const t = performance.now();
+  for (let k = 0; k < 20; k++) { f(k); top_.offsetHeight; }
+  out.push(name + ' ' + ((performance.now() - t) / 20).toFixed(2) + ' ms');
+}
+document.title = rows + ' rows: ' + out.join(', ');
+</script>

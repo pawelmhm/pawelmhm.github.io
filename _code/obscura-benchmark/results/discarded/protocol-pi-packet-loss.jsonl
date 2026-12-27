@@ -1,0 +1,18 @@
+{"mode":"real","at":"2026-12-27T13:33:57.787Z","engine":"headless-shell","page":"(start)","run":0,"start_ms":51}
+{"mode":"real","at":"2026-12-27T13:33:58.115Z","engine":"headless-shell-h1","page":"(start)","run":0,"start_ms":10}
+{"mode":"real","at":"2026-12-27T13:33:58.258Z","engine":"obscura","page":"(start)","run":0,"start_ms":10}
+{"mode":"real","at":"2026-12-27T13:34:37.056Z","engine":"headless-shell","page":"wikipedia","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: Timeout 30000ms exceeded.","protocols":null}
+{"mode":"real","at":"2026-12-27T13:34:41.266Z","engine":"headless-shell-h1","page":"github","run":1,"ready":814,"load":1124,"ok":true,"status":200,"protocols":"{\"http/1.1\":102}"}
+{"mode":"real","at":"2026-12-27T13:34:46.548Z","engine":"obscura","page":"react-dev","run":1,"ready":1332,"load":2219,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:34:58.198Z","engine":"headless-shell-h1","page":"pypi","run":1,"ready":5491,"load":8583,"ok":true,"status":200,"protocols":"{\"http/1.1\":22,\"?\":33}"}
+{"mode":"real","at":"2026-12-27T13:35:02.378Z","engine":"obscura","page":"svelte","run":1,"ready":561,"load":1142,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:35:09.032Z","engine":"headless-shell","page":"hackernews","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://news.ycombinator.com/","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:35:12.134Z","engine":"obscura","page":"books-shop","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: Protocol error (Page.navigate): Network error: Network error: https://books.toscrape.com/: error sending requ","saw":" | 0 chars","protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:35:16.426Z","engine":"headless-shell","page":"bbc","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://www.bbc.com/news","saw":" | 0 chars","protocols":"{\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:35:19.973Z","engine":"headless-shell-h1","page":"mdn","run":1,"ready":221,"load":464,"ok":true,"status":200,"protocols":"{\"http/1.1\":49}"}
+{"mode":"real","at":"2026-12-27T13:35:31.284Z","engine":"headless-shell","page":"npr","run":1,"ready":2385,"load":8212,"ok":true,"status":200,"protocols":"{\"h2\":19,\"?\":33,\"h3\":1}"}
+{"mode":"real","at":"2026-12-27T13:35:35.120Z","engine":"headless-shell-h1","page":"python-docs","run":1,"ready":342,"load":729,"ok":true,"status":200,"protocols":"{\"http/1.1\":18,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:35:51.213Z","engine":"obscura","page":"coinmarketcap","run":1,"ready":10843,"load":5615,"ok":true,"status":200,"protocols":"{}"}
+{"mode":"real","at":"2026-12-27T13:35:58.194Z","engine":"headless-shell-h1","page":"react-dev","run":1,"ready":513,"load":3932,"ok":true,"status":200,"protocols":"{\"http/1.1\":59,\"?\":1}"}
+{"mode":"real","at":"2026-12-27T13:36:14.602Z","engine":"obscura","page":"wikipedia","run":1,"ready":1354,"load":null,"ok":true,"protocols":"{}","error":"page.goto: Target page, context or browser has been closed"}
+{"mode":"real","at":"2026-12-27T13:36:21.023Z","engine":"headless-shell","page":"github","run":1,"ready":null,"load":null,"ok":false,"error":"page.goto: net::ERR_ADDRESS_UNREACHABLE at https://github.com/torvalds/linux","saw":" | 0 chars","protocols":"{\"?\":1}"}

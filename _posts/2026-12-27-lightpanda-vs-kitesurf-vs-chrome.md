@@ -8,7 +8,7 @@ keywords: lightpanda browser, cloudflare kitesurf, headless browser for ai agent
 excerpt: "Two Chrome-free browsers built for AI agents take opposite bets: Lightpanda is written in Zig for speed and low memory, while Cloudflare's Kitesurf runs Rust and WebAssembly in V8 isolates. On a Raspberry Pi 5 across 19 common real websites, Lightpanda was 2.2x faster than Chromium per site and used 82% less memory with five pages open; local Kitesurf was 3.4x slower."
 ---
 
-After testing [Obscura against Chrome](/2026/12/27/obscura-vs-chrome-real-websites/) (where Obscura started 31x faster but loaded real websites 2.4x slower), I ran the same benchmark on two other Chrome-free browser engines:
+After testing [Obscura against Chrome]({% post_url 2026-12-27-obscura-vs-chrome-real-websites %}) (where Obscura started 31x faster but loaded real websites 2.4x slower), I ran the same benchmark on two other Chrome-free browser engines:
 
 - [Lightpanda](https://github.com/lightpanda-io/browser) (v1.0.11): a native binary written from scratch in Zig with V8, claiming to be "16x lighter and 9x faster than Chromium".
 - [Cloudflare Kitesurf](https://github.com/cloudflare/kitesurf) (open-sourced in November 2026): written in Rust compiled to WebAssembly, running inside V8 isolates on Cloudflare's `workerd` runtime.
