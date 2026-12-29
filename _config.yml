@@ -1,10 +1,10 @@
 # Site settings
-title: Python programming, web, data science
+title: Paweł Miech
 email: pawelmhm+github_blog@gmail.com
 description: > # this means to ignore newlines until "baseurl:"
-    Blog about programming (Python) and occasionally about data analysis
+    Hands-on benchmarks, tests, and notes on AI dev tools, browsers, and software engineering.
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://pawelmhm.github.io" # the base hostname & protocol for your site
+url: "https://pawelmiech.com" # the base hostname & protocol for your site
 github_username:  pawelmhm
 author: Pawel Miech
 

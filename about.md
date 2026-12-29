@@ -4,13 +4,13 @@ title: About
 permalink: /about/
 ---
 
-Paweł Miech - Software Engineer
+I'm Paweł Miech, a software engineer.
 
-Python, JavaScript, Scrapy, Twisted, Django, Flask, Python-Pandas, R, SQL, NoSql, PyQt.
+I write hands-on benchmarks, code inspections, and reproducible experiments on AI coding tools, headless browsers, and developer infrastructure. Every test ships with the scripts and raw data so you can run it yourself.
 
-I live in Kraków, Poland. 
-
+* [GitHub](https://github.com/pawelmhm)
+* [YouTube (@PawelAboutTech)](https://www.youtube.com/@PawelAboutTech)
+* [TikTok (@pawelontech)](https://www.tiktok.com/@pawelontech)
 * [LinkedIn](https://www.linkedin.com/in/pawe%C5%82-miech-49a5531a)
-* [Github](https://github.com/pawelmhm)
-* [Stack Overflow](http://stackoverflow.com/users/1757620/pawel-miech)
+* [Stack Overflow](https://stackoverflow.com/users/1757620/pawel-miech)
 

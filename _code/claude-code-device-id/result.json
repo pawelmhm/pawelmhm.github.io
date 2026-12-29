@@ -1,0 +1,61 @@
+{
+  "version": "2.1.358 (Claude Code)",
+  "config_checks": [
+    {
+      "matching_config_files": [
+        ".claude/.claude.json"
+      ],
+      "device_is_64_hex_digits": true
+    },
+    {
+      "matching_config_files": [
+        ".claude/.claude.json"
+      ],
+      "device_is_64_hex_digits": true
+    },
+    {
+      "matching_config_files": [
+        ".claude/.claude.json"
+      ],
+      "device_is_64_hex_digits": true
+    }
+  ],
+  "metadata.user_id": {
+    "account_uuid": {
+      "nonempty": [
+        false,
+        false,
+        false
+      ],
+      "same_profile_different_key_equal": true,
+      "fresh_profile_same_key_equal": true
+    },
+    "cc_entrypoint": {
+      "nonempty": [
+        true,
+        true,
+        true
+      ],
+      "same_profile_different_key_equal": true,
+      "fresh_profile_same_key_equal": true
+    },
+    "device_id": {
+      "nonempty": [
+        true,
+        true,
+        true
+      ],
+      "same_profile_different_key_equal": true,
+      "fresh_profile_same_key_equal": false
+    },
+    "session_id": {
+      "nonempty": [
+        true,
+        true,
+        true
+      ],
+      "same_profile_different_key_equal": false,
+      "fresh_profile_same_key_equal": false
+    }
+  }
+}
